@@ -1,0 +1,39 @@
+# Kana Name
+
+A browser-based name-to-katakana app by Beebird Labs.
+
+Source: https://github.com/Beebird-Labs/kana-name
+
+GitHub Pages publishes the generated `docs/` directory from `main`. Run `npm run build` before pushing source changes. The organization’s Pages domain determines the hosted app address.
+
+A static, browser-local app for finding documented name spellings, making rough language-aware katakana estimates, and constructing names with a romaji-assisted syllabary.
+
+## Open the app
+
+Double-click **Kana Name.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
+
+## Edit the app
+
+Edit `dist/index.html`, `dist/styles.css`, `dist/app.js`, or `dist/kana.js`. With Node.js installed, run `npm run build` to regenerate **Kana Name.html** and the GitHub Pages `docs/` folder, and `npm test` to run the existing checks. There are no npm dependencies to install.
+
+For development using the separate source files, run `npm run dev` and open http://127.0.0.1:4173. Python 3 is needed for that optional development server.
+
+## Name data and attribution
+
+The 2026-12-05 dictionary snapshot is adapted from JMnedict / ENAMDICT, © James William Breen and the Electronic Dictionary Research and Development Group. The adapted dictionary collection is CC BY-SA 4.0. Records retain source entry sequence numbers. A small number of additions cite Wiktionary contributors (CC BY-SA 4.0), the Japan Foundation Madrid, or the Shogakukan Spanish–Japanese dictionary hosted on Kotobank. Only factual name/spelling pairs are included from the last two sources.
+
+English, Spanish, and Brazilian Portuguese subsets use Faker's locale name lists (MIT, copyright Faker contributors), supplemented with names used in Brazil and individually cited additions. Names can appear in several subsets; tags describe name usage, not an assertion that every variant matches that language's pronunciation. The full dictionary also includes names from other languages. Accent-insensitive search groups accented spellings for lookup. User-supplied alternate Latin spellings are maintained in `scripts/inputs/aliases.json`; they are searchable in Known names and resolve to the canonical name in Best guess when there is no exact dictionary entry.
+
+- Dictionary documentation: https://www.edrdg.org/enamdict/enamdict_doc.html
+- EDRDG licence: https://www.edrdg.org/edrdg/licence.html
+- CC BY-SA 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+- Faker source: https://github.com/faker-js/faker/tree/next/src/locales
+- Wiktionary: https://en.wiktionary.org/
+
+## Updating data
+
+Before each monthly release, run `python3 scripts/update_names.py` to download the latest JMnedict snapshot and regenerate `dist/names.json` and `dist/meta.json`. Refresh the three Faker input lists from the links above if language coverage needs updating. Review changes, run `npm test`, check the three modes in the browser, and run `npm run build` to regenerate the standalone HTML file. The script caches the downloaded XML under ignored `scripts/.cache/`; credentials are never required. No recurring automation is configured.
+
+## Practical limits
+
+Published alternatives are preserved rather than silently collapsed into a universal pronunciation. Best guess first checks the library, then uses simple spelling rules; unfamiliar English spellings, regional sounds and silent letters may need a romaji override. It is not a learned pronunciation model. Japanese speech requires an installed device voice. Search and conversion run locally; the app makes no conversion API requests. The app uses system fonts and makes no automatic network requests. Source links open external sites only when you choose them. Updating the dictionary is an optional maintenance step that requires an internet connection.

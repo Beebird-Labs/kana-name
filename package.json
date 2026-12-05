@@ -1,0 +1,11 @@
+{
+  "name": "kana-name",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "dev": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "build": "node scripts/build_local.mjs && node scripts/build_pages.mjs",
+    "test": "node tests.mjs"
+  }
+}
