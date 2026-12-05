@@ -8,7 +8,7 @@ const inlineJSON = name => JSON.stringify(JSON.parse(read(name))).replace(/</g, 
 // Bundle webfonts and their licences so the single HTML file stays offline.
 const styles = read('dist/styles.css').replace(/url\("(fonts\/[^"/]+\.woff2)"\)/g,
   (_, name) => `url("data:font/woff2;base64,${readFileSync(resolve(root, 'dist', name)).toString('base64')}")`);
-const fontLicences = ['dela-gothic-one', 'rampart-one', 'new-tegomin'].map(name =>
+const fontLicences = ['dela-gothic-one', 'rampart-one', 'mochiy-pop-p-one', 'noto-sans-jp-900'].map(name =>
   `<script type="text/plain" data-font-licence="${name}">${read(`dist/fonts/${name}-OFL.txt`).replace(/</g, '&lt;')}</script>`).join('\n');
 let app = read('dist/app.js').replace(/^import .*?;\s*/m, '');
 const loading = "const responses=await Promise.all([fetch('names.json'),fetch('meta.json')]);if(responses.some(r=>!r.ok))throw Error('Fetch failed');[names,meta]=await Promise.all(responses.map(r=>r.json()));";

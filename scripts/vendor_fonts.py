@@ -5,9 +5,10 @@ from urllib.parse import urlencode
 from urllib.request import Request, urlopen
 
 DEST = Path(__file__).resolve().parent.parent / 'dist' / 'fonts'
-FONTS = [('Dela Gothic One', 'delagothicone', 'dela-gothic-one'),
-         ('Rampart One', 'rampartone', 'rampart-one'),
-         ('New Tegomin', 'newtegomin', 'new-tegomin')]
+FONTS = [('Dela Gothic One', 'delagothicone', 'dela-gothic-one', 400),
+         ('Rampart One', 'rampartone', 'rampart-one', 400),
+         ('Mochiy Pop P One', 'mochiypoppone', 'mochiy-pop-p-one', 400),
+         ('Noto Sans JP', 'notosansjp', 'noto-sans-jp-900', 900)]
 # The name library and builder emit full-width katakana, including small kana,
 # the long-vowel mark and separator. Include the entire block for future names.
 TEXT = ''.join(chr(code) for code in range(0x30A0, 0x3100))
@@ -19,8 +20,10 @@ def download(url):
         return response.read()
 
 DEST.mkdir(parents=True, exist_ok=True)
-for family, source, filename in FONTS:
-    css = download('https://fonts.googleapis.com/css2?' + urlencode({'family': family, 'text': TEXT})).decode()
+for family, source, filename, weight in FONTS:
+    css = download('https://fonts.googleapis.com/css2?' + urlencode({'family': f'{family}:wght@{weight}', 'text': TEXT})).decode()
+    if f'font-weight: {weight};' not in css:
+        raise RuntimeError(f'Wrong weight returned for {family}')
     match = re.search(r'src: url\((https://fonts\.gstatic\.com/[^)]+)\) format\(\'woff2\'\)', css)
     if not match:
         raise RuntimeError(f'No WOFF2 subset returned for {family}')

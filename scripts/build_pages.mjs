@@ -1,8 +1,9 @@
-import { cpSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+rmSync(resolve(root, 'docs'), { recursive: true, force: true });
 mkdirSync(resolve(root, 'docs'), { recursive: true });
 cpSync(resolve(root, 'dist'), resolve(root, 'docs'), { recursive: true });
 // Each release must load matching HTML, styles and modules, even when the

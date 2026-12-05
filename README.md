@@ -14,7 +14,7 @@ Double-click **Kana Name.html** in this folder. It opens in your regular browser
 
 ## Choose a font
 
-Use **Katakana font** on the name card to choose System default, Dela Gothic One, Rampart One, or New Tegomin. The choice applies to your katakana preview and printed labels in all three modes. Copy still copies plain katakana text.
+Use **Font** on the name card to choose System default, Dela Gothic One, Rampart One, Mochiy Pop P One, or Noto Sans JP (900). The choice applies to your katakana preview and printed labels in all three modes. Copy still copies plain katakana text.
 
 The three additional fonts are bundled katakana subsets from Google Fonts under the SIL Open Font License 1.1. Their licences are in `dist/fonts/` and embedded in the standalone HTML. Run `python3 scripts/vendor_fonts.py` only when refreshing these assets (requires internet), then rebuild.
 

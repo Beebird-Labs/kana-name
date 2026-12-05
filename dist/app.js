@@ -14,8 +14,7 @@ function variants(row){return [...new Map(row.variants.map(v=>[v.kana,v])).value
 function otherSpellings(row,name){return [row.name,...(row.aliases||[])].filter(spelling=>normalize(spelling)!==normalize(name)).join(' · ')}
 function enteredSpelling(row,raw){return [row.name,...(row.aliases||[])].some(name=>normalize(name)===normalize(raw))?raw:row.name}
 function choose(row,index=0,interactive=false,name=row.name){if(mode==='known'){selected=row;selectedName=name;variantIndex=index}const v=variants(row)[index];setOutput({name,kana:v.kana,kind:'known',row,variant:v});renderResults();if(interactive&&matchMedia('(max-width:760px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})}
-function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#undo').disabled=history.length===0;$('#selected-name').textContent=value.name||(value.kind==='build'?'Your creation':'Your name');$('#selected-kana').textContent=value.kana||'…';$('#selected-kana').style.fontSize=value.kana.length>12?'30px':value.kana.length>7?'39px':'';$('#selected-romaji').textContent=value.kana?toRomaji(value.kana):value.kind==='build'?'Add a sound to begin':'Enter a name to begin';
- const status=$('#result-status');status.className='tag'+(value.kind==='guess'?' estimate':value.kind==='build'?' manual':'');status.textContent={known:'DICTIONARY SPELLING',guess:'BEST GUESS',build:'YOUR SPELLING'}[value.kind];
+function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#undo').disabled=history.length===0;$('#selected-name').textContent=value.name||(value.kind==='build'?'Your creation':'Your name');$('#selected-kana').textContent=value.kana||'…';$('#selected-romaji').textContent=value.kana?toRomaji(value.kana):value.kind==='build'?'Add a sound to begin':'Enter a name to begin';
  $('#result-detail').textContent=!value.kana?'':{known:'A published spelling of your name.',guess:'An estimate. Check the pronunciation.',build:'Put together, one sound at a time.'}[value.kind];
  $('#sound-breakdown').replaceChildren(...breakdown(value.kana).map(t=>{const d=el('span','sound-token');d.append(el('b','',t.kana),el('small','',t.romaji));return d}));
  $('#variants-area').replaceChildren();$('#source-area').replaceChildren();$('#source-area').hidden=value.kind==='build'||!value.kana;
@@ -23,18 +22,34 @@ function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#u
  const a=el('a','',value.variant.source==='jmnedict'?`JMnedict · entry ${value.variant.id}`:value.variant.label||'Published source');a.href=value.variant.url||'https://www.edrdg.org/enamdict/enamdict_doc.html';a.target='_blank';a.rel='noopener';$('#source-area').append('Source: ',a);}
  else $('#source-area').textContent=value.kind==='guess'?'Generated from simple spelling rules; not a verified name spelling.':'';
  $('#copy').disabled=!value.kana;$('#print-label-button').disabled=!value.kana;$('#edit-builder').hidden=mode==='build'||!value.kana;
+ fitPreview();
 }
-const nameFonts={system:'','dela-gothic-one':'Dela Gothic One','rampart-one':'Rampart One','new-tegomin':'New Tegomin'};
+// Use the larger preview size whenever the name fits; shrink longer names to
+// keep every character visible within the card's available width and height.
+function fitPreview(){
+ const kana=$('#selected-kana');
+ kana.style.fontSize='';
+ const style=getComputedStyle(kana),maximum=parseFloat(style.fontSize),heightLimit=Math.ceil(parseFloat(style.maxHeight));
+ // Font ascenders/descenders can extend beyond the rounded line box. Compare
+ // against the fixed available height, rather than the shrinking line itself.
+ for(let size=maximum;size>14&&(kana.scrollWidth>kana.clientWidth||kana.scrollHeight>heightLimit);){
+  size=Math.max(14,size-1);kana.style.fontSize=size+'px';
+ }
+}
+let previewWidth=0;
+new ResizeObserver(([entry])=>{if(entry.contentRect.width!==previewWidth){previewWidth=entry.contentRect.width;fitPreview()}}).observe($('.card-center'));
+document.fonts.addEventListener('loadingdone',fitPreview);
+const nameFonts={system:'','dela-gothic-one':'Dela Gothic One','rampart-one':'Rampart One','mochiy-pop-p-one':'Mochiy Pop P One','noto-sans-jp-900':'Noto Sans JP'};
 async function loadNameFont(){
  const family=nameFonts[$('#name-font').value];
- if(family)await document.fonts.load(`400 36px "${family}"`,output.kana||'サメ');
+ if(family)await document.fonts.load(`${family==='Noto Sans JP'?900:400} 36px "${family}"`,output.kana||'サメ');
  await document.fonts.ready;
 }
 $('#name-font').onchange=async()=>{
  const choice=$('#name-font').value,family=nameFonts[choice];
  document.body.dataset.kanaFont=choice;
  document.documentElement.style.setProperty('--name-font',family?`"${family}", var(--jp)`:'var(--jp)');
- try{await loadNameFont();if($('#print-dialog').open)updateLabel()}catch{toast('The font could not load. Try the system font.')}
+ try{await loadNameFont();fitPreview();if($('#print-dialog').open)updateLabel()}catch{toast('The font could not load. Try the system font.')}
 };
 // Measure using the selected font so long names fit without truncation.
 function fitLabel(label){
