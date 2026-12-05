@@ -12,6 +12,12 @@ A static, browser-local app for finding documented name spellings, making rough 
 
 Double-click **Kana Name.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
 
+## Print a thermal label
+
+Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with black katakana and optional original-name and romaji lines. Long text shrinks to fit. Names made in Build your own print without an original-name line.
+
+Select **Print 3 × 2-inch label**, choose your installed thermal printer, and set the paper to **3 × 2 inches**, scale to **100% / actual size**, margins to **none**, and headers and footers to **off**. The app supplies the page size; the browser and printer driver control the final settings. Printing also works from the offline HTML file.
+
 ## Edit the app
 
 Edit `dist/index.html`, `dist/styles.css`, `dist/app.js`, or `dist/kana.js`. With Node.js installed, run `npm run build` to regenerate **Kana Name.html** and the GitHub Pages `docs/` folder, and `npm test` to run the existing checks. There are no npm dependencies to install.

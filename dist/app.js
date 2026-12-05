@@ -20,8 +20,39 @@ function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#u
  if(value.kind==='known'&&value.row){if(value.row.aliases?.length)$('#variants-area').append(el('div','','Also spelled: '+value.row.aliases.join(' · ')));const vs=variants(value.row);if(vs.length>1){$('#variants-area').append(el('span','','Published alternatives: '));vs.forEach((v,i)=>{const b=el('button','variant-button'+(v.kana===value.kana?' active':''),v.kana);b.lang='ja';b.setAttribute('aria-pressed',String(v.kana===value.kana));b.onclick=()=>choose(value.row,i);$('#variants-area').append(b)});$('#variants-area').append(el('div','','Alternatives may reflect other languages or pronunciations.'))}
  const a=el('a','',value.variant.source==='jmnedict'?`JMnedict · entry ${value.variant.id}`:value.variant.label||'Published source');a.href=value.variant.url||'https://www.edrdg.org/enamdict/enamdict_doc.html';a.target='_blank';a.rel='noopener';$('#source-area').append('Source: ',a);}
  else $('#source-area').textContent=value.kind==='guess'?'Generated from simple spelling rules; not a verified name spelling.':'';
- $('#copy').disabled=!value.kana;$('#speak').disabled=!value.kana;$('#edit-builder').hidden=mode==='build'||!value.kana;
+ $('#copy').disabled=!value.kana;$('#speak').disabled=!value.kana;$('#print-label-button').disabled=!value.kana;$('#edit-builder').hidden=mode==='build'||!value.kana;
 }
+// Measure using the installed fonts so long names fit without truncation.
+function fitLabel(label){
+ const lines=[...label.children].filter(line=>!line.hidden);
+ const sizes=[14,36,11],minimums=[8,10,7];
+ [...label.children].forEach((line,i)=>line.style.fontSize=sizes[i]+'pt');
+ for(let step=0;step<64;step++){
+  const style=getComputedStyle(label),available=label.clientHeight-parseFloat(style.paddingTop)-parseFloat(style.paddingBottom);
+  const height=lines.reduce((sum,line)=>sum+line.getBoundingClientRect().height,0)+Math.max(0,lines.length-1)*parseFloat(style.rowGap);
+  if(height<=available&&lines.every(line=>line.scrollWidth<=line.clientWidth))break;
+  [...label.children].forEach((line,i)=>{sizes[i]=Math.max(minimums[i],sizes[i]-.5);line.style.fontSize=sizes[i]+'pt'});
+ }
+}
+function updateLabel(){
+ const name=output.kind==='build'?'':output.name;
+ for(const label of $$('.thermal-label')){
+  const [nameLine,kanaLine,romajiLine]=label.children;
+  nameLine.textContent=name;nameLine.hidden=!name||!$('#label-show-name').checked;
+  kanaLine.textContent=output.kana;
+  romajiLine.textContent=toRomaji(output.kana);romajiLine.hidden=!$('#label-show-romaji').checked;
+  fitLabel(label);
+ }
+}
+$('#print-label-button').onclick=()=>{
+ $('#label-show-name').disabled=output.kind==='build'||!output.name;
+ $('#print-dialog').showModal();updateLabel();
+};
+$('#label-show-name').onchange=updateLabel;$('#label-show-romaji').onchange=updateLabel;
+$('#close-print').onclick=()=>$('#print-dialog').close();
+$('#print-confirm').onclick=async()=>{await document.fonts.ready;updateLabel();window.print()};
+window.addEventListener('beforeprint',updateLabel);
+new ResizeObserver(()=>{if($('#print-dialog').open)updateLabel()}).observe($('#label-preview-shell'));
 function renderResults(){if(!names.length)return;const q=normalize($('#name-search').value);let pool=names.filter(n=>(language==='all'||n.languages.includes(language))&&(!q||normalize(n.name).includes(q)||(n.aliases||[]).some(alias=>normalize(alias).includes(q))||n.variants.some(v=>v.kana.includes(q))));
  if(q)pool.sort((a,b)=>(normalize(a.name)===q?-2:normalize(a.name).startsWith(q)?-1:0)-(normalize(b.name)===q?-2:normalize(b.name).startsWith(q)?-1:0)||a.name.localeCompare(b.name));
  else if(language==='all'){const f=featured.map(n=>names.find(r=>normalize(r.name)===normalize(n))).filter(Boolean);pool=[...f,...pool.filter(n=>!f.includes(n))]}
