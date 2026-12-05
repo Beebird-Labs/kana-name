@@ -1,4 +1,4 @@
-import {charts,specials,filterKana,normalize,fromRomaji,breakdown,toRomaji,guessName} from './kana.js';
+import {charts,specials,filterKana,normalize,fromRomaji,breakdown,toRomaji,guessName} from './kana.js?v=6607592c7083';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 let names=[],meta={},mode='known',language='all',chart='basic',limit=7,selected=null,selectedName='',variantIndex=0,builder='',history=[],toastTimer;
 const labels={en:'English',es:'Spanish',pt_BR:'Brazilian Portuguese'};
