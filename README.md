@@ -12,6 +12,12 @@ A static, browser-local app for finding documented name spellings, making rough 
 
 Double-click **Kana Name.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
 
+## Choose a font
+
+Use **Katakana font** on the name card to choose System default, Dela Gothic One, Rampart One, or New Tegomin. The choice applies to your katakana preview and printed labels in all three modes. Copy still copies plain katakana text.
+
+The three additional fonts are bundled katakana subsets from Google Fonts under the SIL Open Font License 1.1. Their licences are in `dist/fonts/` and embedded in the standalone HTML. Run `python3 scripts/vendor_fonts.py` only when refreshing these assets (requires internet), then rebuild.
+
 ## Print a thermal label
 
 Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with black katakana and optional original-name and romaji lines. Long text shrinks to fit. Names made in Build your own print without an original-name line.
@@ -44,4 +50,4 @@ Before each monthly release, run `python3 scripts/update_names.py` to download t
 
 ## Practical limits
 
-Published alternatives are preserved rather than silently collapsed into a universal pronunciation. Best guess first checks the library, then uses simple spelling rules; unfamiliar English spellings, regional sounds and silent letters may need refinement in Build your own. It is not a learned pronunciation model. Japanese speech requires an installed device voice. Search and conversion run locally; the app makes no conversion API requests. The app uses system fonts and makes no automatic network requests. Source links open external sites only when you choose them. Updating the dictionary is an optional maintenance step that requires an internet connection.
+Published alternatives are preserved rather than silently collapsed into a universal pronunciation. Best guess first checks the library, then uses simple spelling rules; unfamiliar English spellings, regional sounds and silent letters may need refinement in Build your own. It is not a learned pronunciation model. Japanese speech requires an installed device voice. Search and conversion run locally; the app makes no conversion API requests. The app uses system fonts and bundled katakana fonts, and makes no automatic external network requests. Source links open external sites only when you choose them. Updating the dictionary is an optional maintenance step that requires an internet connection.

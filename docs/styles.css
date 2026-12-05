@@ -7,6 +7,15 @@
 .kana-key small{font-size:14px}.special-chart .kana-key small{font-size:12px}.filter{font-size:14px}.variant-button{font-size:14px}.input-help,.missing-note{font-size:13px}.tag,.results-heading,.special-heading{font-size:12px;letter-spacing:.8px}.source-area{font-size:12px}.chart-tab{font-size:14px}.sound-token small{font-size:12px}.card-bottom>span{font-size:12px}.special-chart{grid-template-columns:repeat(6,1fr)}
 @media(max-width:1050px){.tag{font-size:10px}.card-ja{display:none}.card-bottom{flex-wrap:wrap}.card-bottom>span{max-width:200px}}
 @media(max-width:760px){.filter{font-size:13px}.tag{font-size:11px}.results-heading{font-size:10px}.card-ja{display:block}.special-chart{grid-template-columns:repeat(6,1fr)}}
+@font-face{font-family:'Dela Gothic One';src:url("fonts/dela-gothic-one.woff2") format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Rampart One';src:url("fonts/rampart-one.woff2") format('woff2');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'New Tegomin';src:url("fonts/new-tegomin.woff2") format('woff2');font-style:normal;font-weight:400;font-display:swap}
+.selected-kana,.label-kana{font-family:var(--name-font,var(--jp))}
+body[data-kana-font]:not([data-kana-font="system"]) :is(.selected-kana,.label-kana){font-weight:400}
+.font-picker{display:flex;align-items:center;justify-content:center;gap:12px;padding:0 22px 18px;font-size:12px;color:#737f90}
+.font-picker select{min-width:0;max-width:100%;padding:7px 28px 7px 9px;border:1px solid var(--line);border-radius:6px;background:#fff;color:#343c48}
+@media(max-width:760px){.font-picker{padding:0 14px 8px;gap:8px}.font-picker select{padding-top:5px;padding-bottom:5px}}
+
 /* Keep compact results visible above the controls in every mobile mode. */
 @media(max-width:760px){
   .mode{flex-direction:column;gap:5px;flex-wrap:nowrap}
@@ -40,7 +49,7 @@
 .thermal-label{box-sizing:border-box;width:3in;height:2in;flex-shrink:0;padding:.14in;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.06in;background:#fff;color:#000;text-align:center;overflow:hidden;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .label-preview-shell .thermal-label{max-width:100%;height:auto;aspect-ratio:3/2;box-shadow:0 1px 6px #0002}
 .thermal-label>div{width:100%;flex-shrink:0;overflow-wrap:anywhere;line-height:1.2;margin:0;letter-spacing:0}
-.label-kana{font-family:var(--jp);font-weight:600}.label-name{font-weight:600}
+.label-kana{font-weight:600}.label-name{font-weight:600}
 .label-options{display:flex;flex-direction:column;gap:12px;margin:20px 0;font-size:14px}
 .label-options label{display:flex;align-items:center;gap:9px}.label-options input{accent-color:var(--red);width:17px;height:17px;margin:0}
 .label-options label:has(input:disabled){color:var(--muted)}

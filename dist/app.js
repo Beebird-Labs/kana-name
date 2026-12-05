@@ -24,7 +24,19 @@ function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#u
  else $('#source-area').textContent=value.kind==='guess'?'Generated from simple spelling rules; not a verified name spelling.':'';
  $('#copy').disabled=!value.kana;$('#speak').disabled=!value.kana;$('#print-label-button').disabled=!value.kana;$('#edit-builder').hidden=mode==='build'||!value.kana;
 }
-// Measure using the installed fonts so long names fit without truncation.
+const nameFonts={system:'','dela-gothic-one':'Dela Gothic One','rampart-one':'Rampart One','new-tegomin':'New Tegomin'};
+async function loadNameFont(){
+ const family=nameFonts[$('#name-font').value];
+ if(family)await document.fonts.load(`400 36px "${family}"`,output.kana||'サメ');
+ await document.fonts.ready;
+}
+$('#name-font').onchange=async()=>{
+ const choice=$('#name-font').value,family=nameFonts[choice];
+ document.body.dataset.kanaFont=choice;
+ document.documentElement.style.setProperty('--name-font',family?`"${family}", var(--jp)`:'var(--jp)');
+ try{await loadNameFont();if($('#print-dialog').open)updateLabel()}catch{toast('The font could not load. Try the system font.')}
+};
+// Measure using the selected font so long names fit without truncation.
 function fitLabel(label){
  const lines=[...label.children].filter(line=>!line.hidden);
  const sizes=[14,36,11],minimums=[8,10,7];
@@ -52,7 +64,7 @@ $('#print-label-button').onclick=()=>{
 };
 $('#label-show-name').onchange=updateLabel;$('#label-show-romaji').onchange=updateLabel;
 $('#close-print').onclick=()=>$('#print-dialog').close();
-$('#print-confirm').onclick=async()=>{await document.fonts.ready;updateLabel();window.print()};
+$('#print-confirm').onclick=async()=>{try{await loadNameFont();updateLabel();window.print()}catch{toast('The font could not load. Try the system font.')}};
 window.addEventListener('beforeprint',updateLabel);
 new ResizeObserver(()=>{if($('#print-dialog').open)updateLabel()}).observe($('#label-preview-shell'));
 function renderResults(){if(!names.length)return;const raw=$('#name-search').value.trim(),q=normalize(raw);let pool=names.filter(n=>(language==='all'||n.languages.includes(language))&&(!q||normalize(n.name).includes(q)||(n.aliases||[]).some(alias=>normalize(alias).includes(q))||n.variants.some(v=>v.kana.includes(q))));
