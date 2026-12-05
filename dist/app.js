@@ -4,7 +4,7 @@ let names=[],meta={},mode='known',language='all',chart='basic',limit=7,selected=
 const labels={en:'English',es:'Spanish',pt_BR:'Brazilian Portuguese'};
 const featured=['Emma','John','Maria','José','João','Sofia','Christopher'];
 let output={name:'Emma',kana:'エマ',kind:'known'},guessOutput={name:'',kana:'',kind:'guess'};
-const mobileLayout=matchMedia('(max-width:760px)'),resultCard=$('.name-card');
+const mobileLayout=matchMedia('(max-width:900px)'),resultCard=$('.name-card');
 function placeResultCard(){const parent=mobileLayout.matches?$('.workspace'):$('.preview-area');if(resultCard.parentElement!==parent)parent.prepend(resultCard)}
 mobileLayout.addEventListener('change',placeResultCard);
 placeResultCard();
@@ -13,7 +13,7 @@ function toast(text){$('#toast').textContent=text;$('#toast').classList.add('sho
 function variants(row){return [...new Map(row.variants.map(v=>[v.kana,v])).values()]}
 function otherSpellings(row,name){return [row.name,...(row.aliases||[])].filter(spelling=>normalize(spelling)!==normalize(name)).join(' · ')}
 function enteredSpelling(row,raw){return [row.name,...(row.aliases||[])].some(name=>normalize(name)===normalize(raw))?raw:row.name}
-function choose(row,index=0,interactive=false,name=row.name){if(mode==='known'){selected=row;selectedName=name;variantIndex=index}const v=variants(row)[index];setOutput({name,kana:v.kana,kind:'known',row,variant:v});renderResults();if(interactive&&matchMedia('(max-width:760px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})}
+function choose(row,index=0,interactive=false,name=row.name){if(mode==='known'){selected=row;selectedName=name;variantIndex=index}const v=variants(row)[index];setOutput({name,kana:v.kana,kind:'known',row,variant:v});renderResults();if(interactive&&matchMedia('(max-width:900px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})}
 function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#undo').disabled=history.length===0;$('#selected-name').textContent=value.name||(value.kind==='build'?'Your creation':'Your name');$('#selected-kana').textContent=value.kana||'…';$('#selected-romaji').textContent=value.kana?toRomaji(value.kana):value.kind==='build'?'Add a sound to begin':'Enter a name to begin';
  $('#sound-breakdown').replaceChildren(...breakdown(value.kana).map(t=>{const d=el('span','sound-token');d.append(el('b','',t.kana),el('small','',t.romaji));return d}));
  $('#variants-area').replaceChildren();$('#source-area').replaceChildren();$('#source-area').hidden=value.kind==='build'||!value.kana;
@@ -72,14 +72,63 @@ function updateLabel(){
   fitLabel(label);
  }
 }
+function labelPdf(){
+ const label=$('#print-label'),scale=900/label.clientWidth;
+ const canvas=document.createElement('canvas');canvas.width=900;canvas.height=Math.round(label.clientHeight*scale);
+ const ctx=canvas.getContext('2d');ctx.scale(scale,scale);ctx.fillStyle='#fff';ctx.fillRect(0,0,label.clientWidth,label.clientHeight);
+ ctx.fillStyle='#000';ctx.textAlign='center';ctx.textBaseline='middle';
+ const visible=[...label.children].filter(line=>!line.hidden),available=label.clientWidth-2*parseFloat(getComputedStyle(label).paddingLeft);
+ const gap=parseFloat(getComputedStyle(label).rowGap);
+ const parts=visible.map(line=>{const style=getComputedStyle(line);return{text:line.textContent,size:parseFloat(style.fontSize),weight:style.fontWeight,family:style.fontFamily}});
+ function rows(part){
+  ctx.font=`${part.weight} ${part.size}px ${part.family}`;
+  const result=[];let row='';
+  for(const char of part.text){if(row&&ctx.measureText(row+char).width>available){result.push(row);row=char}else row+=char}
+  if(row)result.push(row);
+  return result;
+ }
+ let lines=[],height=0;
+ for(let attempt=0;attempt<100;attempt++){
+  lines=parts.map(rows);height=lines.reduce((sum,row,i)=>sum+row.length*parts[i].size*1.2,0)+Math.max(0,parts.length-1)*gap;
+  if(height<=label.clientHeight-2*parseFloat(getComputedStyle(label).paddingTop))break;
+  parts.forEach(part=>part.size*=.96);
+ }
+ let y=(label.clientHeight-height)/2;
+ parts.forEach((part,i)=>{ctx.font=`${part.weight} ${part.size}px ${part.family}`;for(const row of lines[i]){ctx.fillText(row,label.clientWidth/2,y+part.size*.6);y+=part.size*1.2}if(i<parts.length-1)y+=gap});
+ return new Promise((resolve,reject)=>canvas.toBlob(blob=>blob?blob.arrayBuffer().then(bytes=>resolve(makePdf(new Uint8Array(bytes),canvas.width,canvas.height))):reject(new Error('Could not render label')),'image/jpeg',.96));
+}
+function makePdf(image,width,height){
+ const encoder=new TextEncoder(),chunks=[];let length=0;const offsets=[0];
+ function add(data){const bytes=typeof data==='string'?encoder.encode(data):data;chunks.push(bytes);length+=bytes.length}
+ function object(number,body){offsets[number]=length;add(`${number} 0 obj\n${body}\nendobj\n`)}
+ add('%PDF-1.4\n');
+ object(1,'<< /Type /Catalog /Pages 2 0 R >>');
+ object(2,'<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+ object(3,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 216 144] /Resources << /XObject << /Im0 4 0 R >> >> /Contents 5 0 R >>');
+ offsets[4]=length;add(`4 0 obj\n<< /Type /XObject /Subtype /Image /Width ${width} /Height ${height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${image.length} >>\nstream\n`);add(image);add('\nendstream\nendobj\n');
+ const command='q\n216 0 0 144 0 0 cm\n/Im0 Do\nQ\n';
+ object(5,`<< /Length ${encoder.encode(command).length} >>\nstream\n${command}endstream`);
+ const xref=length;add('xref\n0 6\n0000000000 65535 f \n');
+ for(let i=1;i<=5;i++)add(`${String(offsets[i]).padStart(10,'0')} 00000 n \n`);
+ add(`trailer\n<< /Size 6 /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
+ return new Blob(chunks,{type:'application/pdf'});
+}
 $('#print-label-button').onclick=()=>{
  $('#label-show-name').disabled=output.kind==='build'||!output.name;
  $('#print-dialog').showModal();updateLabel();
 };
 $('#label-show-name').onchange=updateLabel;$('#label-show-romaji').onchange=updateLabel;
 $('#close-print').onclick=()=>$('#print-dialog').close();
-$('#print-confirm').onclick=async()=>{try{await loadNameFont();updateLabel();window.print()}catch{toast('The font could not load. Try the system font.')}};
-window.addEventListener('beforeprint',updateLabel);
+$('#print-confirm').onclick=async()=>{
+ const button=$('#print-confirm');button.disabled=true;
+ try{
+  await loadNameFont();updateLabel();
+  const pdf=await labelPdf(),url=URL.createObjectURL(pdf),a=document.createElement('a');
+  a.href=url;a.download=`Kana Name - ${(output.kind==='build'?'Katakana':output.name||'Label').replace(/[\\/:*?"<>|]/g,'').slice(0,60)}.pdf`;
+  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),60000);
+  $('#print-dialog').close();
+ }catch{toast('Could not create the PDF. Please try again.')}finally{button.disabled=false}
+};
 new ResizeObserver(()=>{if($('#print-dialog').open)updateLabel()}).observe($('#label-preview-shell'));
 function renderResults(){if(!names.length)return;const raw=$('#name-search').value.trim(),q=normalize(raw);let pool=names.filter(n=>(language==='all'||n.languages.includes(language))&&(!q||normalize(n.name).includes(q)||(n.aliases||[]).some(alias=>normalize(alias).includes(q))||n.variants.some(v=>v.kana.includes(q))));
  if(q)pool.sort((a,b)=>(normalize(a.name)===q?-2:normalize(a.name).startsWith(q)?-1:0)-(normalize(b.name)===q?-2:normalize(b.name).startsWith(q)?-1:0)||a.name.localeCompare(b.name));
@@ -117,8 +166,8 @@ function generate(){const raw=$('#guess-name').value.trim(),lang=$('#guess-langu
  const r=guessName(raw,lang);if(r.error){toast(r.error);return}setOutput({name:raw,kana:r.kana,kind:'guess'});
 }
 $$('.mode').forEach(b=>b.onclick=()=>switchMode(b.dataset.mode));$$('.filter').forEach(b=>b.onclick=()=>{language=b.dataset.language;limit=7;$$('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});renderResults()});
-$('#name-search').oninput=()=>{limit=7;renderResults()};$('#load-more').onclick=()=>{limit+=40;renderResults()};$('#try-guess').onclick=()=>{if($('#name-search').value)$('#guess-name').value=$('#name-search').value;switchMode('guess');$('#guess-name').focus()};$('#try-build').onclick=()=>switchMode('build');const generateAndReveal=()=>{const before=output;generate();if(output!==before&&matchMedia('(max-width:760px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};$('#generate').onclick=generateAndReveal;$('#clear-guess').onclick=()=>{$('#guess-name').value='';setOutput({name:'',kana:'',kind:'guess'});$('#guess-name').focus()};$('#guess-name').onkeydown=e=>{if(e.key==='Enter')generateAndReveal()};
-$('#edit-builder').onclick=()=>{builder=output.kana;history=[];switchMode('build');if(matchMedia('(max-width:760px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};
+$('#name-search').oninput=()=>{limit=7;renderResults()};$('#load-more').onclick=()=>{limit+=40;renderResults()};$('#try-guess').onclick=()=>{if($('#name-search').value)$('#guess-name').value=$('#name-search').value;switchMode('guess');$('#guess-name').focus()};$('#try-build').onclick=()=>switchMode('build');const generateAndReveal=()=>{const before=output;generate();if(output!==before&&matchMedia('(max-width:900px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};$('#generate').onclick=generateAndReveal;$('#clear-guess').onclick=()=>{$('#guess-name').value='';setOutput({name:'',kana:'',kind:'guess'});$('#guess-name').focus()};$('#guess-name').onkeydown=e=>{if(e.key==='Enter')generateAndReveal()};
+$('#edit-builder').onclick=()=>{builder=output.kana;history=[];switchMode('build');if(matchMedia('(max-width:900px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};
 $$('.chart-tab').forEach(b=>b.onclick=()=>{chart=b.dataset.chart;$('#romaji-input').value='';renderChart()});
 $('#romaji-input').oninput=()=>{renderChart();$('#romaji-feedback').textContent='Type to filter all sounds. Choose a key, or press Add / Enter to add your romaji.'};
 $('#clear-kana-filter').onclick=resetKanaFilter;renderChart();
