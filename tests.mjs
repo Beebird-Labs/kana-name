@@ -22,4 +22,18 @@ for(const [name,k] of [['Anna','アナ'],['Gabriel','ガブリエル'],['Jared',
  const row=names.find(n=>normalize(n.name)===normalize(name));assert.equal(row?.variants[0].kana,k,name);assert.equal(row.variants[0].source,'tuttle',name);
 }
 assert.deepEqual(names.find(n=>n.name==='Jared').aliases,['Jarred','Jarod']);
+const renaut=names.find(n=>n.name==='Renaut');
+assert.equal(renaut?.variants[0].kana,'レノー');
+assert.equal(renaut.variants[0].source,'user');
+assert.equal(renaut.usage,'South African');
+assert.deepEqual(renaut.languages,[]);
+assert.deepEqual(renaut.aliases,['Renaud','Renault']);
+const aliases=JSON.parse(readFileSync('./scripts/inputs/aliases.json'));
+assert.deepEqual(aliases.Jared,['Jarred','Jarod']);
+assert.deepEqual(renaut.aliases,aliases.Renaut);
+const custom=JSON.parse(readFileSync('./scripts/inputs/supplement.json')).find(n=>n.name==='Renaut');
+assert.equal(custom.kana,renaut.variants[0].kana);
+assert.equal(custom.usage,renaut.usage);
+assert.equal(custom.source,'user');
+assert.equal(names.filter(n=>['Renaut','Renaud','Renault'].includes(n.name)).length,1);
 console.log(`Passed romaji, pronunciation rules, and source integrity checks for ${names.length} name records.`);

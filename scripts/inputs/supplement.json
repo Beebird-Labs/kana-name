@@ -353,5 +353,6 @@
 {"name":"Tyrell","languages":["en"],"kana":"タイレル","source":"ut-austin","label":"UT Austin · JOSHU name table","url":"https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=t"},
 {"name":"Ward","languages":["en"],"kana":"ワード","source":"ut-austin","label":"UT Austin · JOSHU name table","url":"https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=w"},
 {"name":"Washington","languages":["pt_BR"],"kana":"ワシントン","source":"ut-austin","label":"UT Austin · JOSHU name table","url":"https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=w"},
-{"name":"Willow","languages":["en"],"kana":"ウィロー","source":"ut-austin","label":"UT Austin · JOSHU name table","url":"https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=w"}
+{"name":"Willow","languages":["en"],"kana":"ウィロー","source":"ut-austin","label":"UT Austin · JOSHU name table","url":"https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=w"},
+{"name":"Renaut","languages":[],"usage":"South African","kana":"レノー","source":"user","id":"renaut-south-africa","label":"User-supplied · South African pronunciation"}
 ]

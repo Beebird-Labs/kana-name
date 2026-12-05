@@ -40,7 +40,8 @@ for e in root.findall('entry'):
 for add in json.loads((base/'supplement.json').read_text()):
  row=rows.setdefault(norm(add['name']),{'name':add['name'],'languages':[],'variants':[]})
  row['languages']=list(dict.fromkeys(row['languages']+add['languages']))
- row['variants'].insert(0,{k:v for k,v in add.items() if k not in ['name','languages']})
+ if add.get('usage'):row['usage']=add['usage']
+ row['variants'].insert(0,{k:v for k,v in add.items() if k not in ['name','languages','usage']})
 # Preserve user-supplied spelling aliases across dictionary refreshes.
 for name,aliases in json.loads((base/'aliases.json').read_text()).items():
  if norm(name) in rows:rows[norm(name)]['aliases']=aliases

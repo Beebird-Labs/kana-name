@@ -12,17 +12,19 @@ A static, browser-local app for finding documented name spellings, making rough 
 
 Double-click **Kana Name.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
 
+Known names shows seven random names under **A SAMPLING OF NAMES** on opening and whenever the search is cleared. Samples respect the selected language filter. Both name fields capitalize name parts as you type, preserving internal capitals.
+
 ## Choose a font
 
 Use **Font** on the name card to choose System default, Dela Gothic One, Rampart One, Mochiy Pop P One, or Noto Sans JP (900). The choice applies to your katakana preview and printed labels in all three modes. Copy still copies plain katakana text.
 
-The three additional fonts are bundled katakana subsets from Google Fonts under the SIL Open Font License 1.1. Their licences are in `dist/fonts/` and embedded in the standalone HTML. Run `python3 scripts/vendor_fonts.py` only when refreshing these assets (requires internet), then rebuild.
+The additional fonts are bundled katakana subsets from Google Fonts under the SIL Open Font License 1.1. Their licences are in `dist/fonts/` and embedded in the standalone HTML. Run `python3 scripts/vendor_fonts.py` only when refreshing these assets (requires internet), then rebuild.
 
 ## Print a thermal label
 
-Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with black katakana and optional original-name and romaji lines. Long text shrinks to fit. Names made in Build your own print without an original-name line.
+Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with a black こんにちは / 私の名前は heading, a thin divider, large katakana, and optional original-name and romaji lines. Names shrink to stay on one line without clipping. Names made in Build your own print without an original-name line. The main card shows katakana and a readable romaji guide; the badge heading appears only in the print preview and label.
 
-Select **Print 3 × 2-inch label**, choose your installed thermal printer, and set the paper to **3 × 2 inches**, scale to **100% / actual size**, margins to **none**, and headers and footers to **off**. The app supplies the page size; the browser and printer driver control the final settings. Printing also works from the offline HTML file.
+Select **Print label** in the preview, choose your installed thermal printer, and set the paper to **3 × 2 inches**, scale to **100% / actual size**, margins to **none**, and headers and footers to **off**. The app supplies the page size; the browser and printer driver control the final settings. Printing also works from the offline HTML file.
 
 ## Edit the app
 
@@ -43,6 +45,8 @@ English, Spanish, and Brazilian Portuguese subsets use Faker's locale name lists
 - Wiktionary: https://en.wiktionary.org/
 - UT Austin JOSHU name table: https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php
 - Tuttle name reference: https://tuttlepublishing.com/content/docs/9784805311448/600%20Common%20Names.pdf
+
+The user-supplied South African name **Renaut → レノー** is retained in the supplement with **Renaud** and **Renault** as aliases. These entries are marked as user-supplied, and labels preserve the spelling entered.
 
 ## Updating data
 
