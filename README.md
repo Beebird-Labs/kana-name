@@ -22,7 +22,7 @@ The additional fonts are bundled katakana subsets from Google Fonts under the SI
 
 ## Print a thermal label
 
-Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with a black こんにちは / 私の名前は heading, a thin divider, large katakana, and optional original-name and romaji lines. Names shrink to stay on one line without clipping. Names made in Build your own print without an original-name line. The main card shows katakana and a readable romaji guide; the badge heading appears only in the print preview and label.
+Choose a spelling in any mode and select **Print label**. The preview uses a 3-inch-wide × 2-inch-high label (76.2 × 50.8 mm), with a black こんにちは / 私の名前は heading, a thin divider, large katakana, and optional original-name and romaji lines. Names shrink to stay on one line without clipping. Names made in Build your own print without an original-name line. The main card shows katakana and small sound cards with individual romaji guides, which wrap and stay visible on narrow screens; the badge heading appears only in the print preview and label.
 
 Select **Print label** in the preview, choose your installed thermal printer, and set the paper to **3 × 2 inches**, scale to **100% / actual size**, margins to **none**, and headers and footers to **off**. The app supplies the page size; the browser and printer driver control the final settings. Printing also works from the offline HTML file.
 
