@@ -1,0 +1,3984 @@
+{
+  "date": "2026-12-05",
+  "instruction": "On all names where UT and Tuttle disagree, go with Tuttle",
+  "sourceOverlapNames": 373,
+  "affectedNames": 156,
+  "newNames": [
+    "Alexandria",
+    "Ariana",
+    "Carmen",
+    "Celeste",
+    "Holly",
+    "Imani",
+    "Janae",
+    "Kara",
+    "Kayla",
+    "Kennedy",
+    "Makayla",
+    "Molly",
+    "Paige",
+    "Shania",
+    "Tristan",
+    "Tucker",
+    "Yesenia"
+  ],
+  "dictionaryRecords": 4954,
+  "method": "Compare complete distinct katakana sets for Latin names shared by the two sources, ignoring Latin case and accents. Pair explicitly grouped names/readings such as Greg; Gregory before comparing. Preserve raw UT kana, including script errors, in the audit. Tuttle PDF order determines the preferred order when it supplies more than one form.",
+  "policy": "Tuttle forms are first in each affected library entry and cite their PDF page. Other independently documented dictionary alternatives remain available. Original UT review classifications describe the historical review, not the current import state.",
+  "sources": {
+    "utAustin": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php",
+    "tuttle": "https://tuttlepublishing.com/content/docs/9784805311448/600%20Common%20Names.pdf",
+    "jmnedict": "https://www.edrdg.org/pub/Nihongo/JMnedict.xml.gz",
+    "jmnedictDocumentation": "https://www.edrdg.org/enamdict/enamdict_doc.html"
+  },
+  "entries": [
+    {
+      "name": "Abraham",
+      "utVariants": [
+        "エーブラハム",
+        "アブラハム"
+      ],
+      "tuttle": [
+        {
+          "name": "Abraham",
+          "kana": "エイブラハム",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "エイブラハム"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エーブラハム",
+        "source": "jmnedict",
+        "id": "5016516"
+      },
+      "dictionaryName": "Abraham",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Adrian",
+      "utVariants": [
+        "エードリアン",
+        "エイドリアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Adrian",
+          "kana": "エイドリアン",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "エイドリアン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アードリアーン",
+        "source": "jmnedict",
+        "id": "5008299"
+      },
+      "dictionaryName": "Adrian",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Adriana",
+      "utVariants": [
+        "アドリアナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Adriana",
+          "kana": "エイドリアナ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エイドリアナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アドリアーナ",
+        "source": "jmnedict",
+        "id": "5009758"
+      },
+      "dictionaryName": "Adriana",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Adrienne",
+      "utVariants": [
+        "エードリアン",
+        "エイドリアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Adrienne",
+          "kana": "エイドリエン",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エイドリエン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エイドリアン",
+        "source": "jmnedict",
+        "id": "5016695"
+      },
+      "dictionaryName": "Adrienne",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Alexander",
+      "utVariants": [
+        "アレキサンダー"
+      ],
+      "tuttle": [
+        {
+          "name": "Alexander",
+          "kana": "アレクサンダー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "アレクサンダー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アレキサンダー",
+        "source": "jmnedict",
+        "id": "5011447"
+      },
+      "dictionaryName": "Alexander",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Alexandra",
+      "utVariants": [
+        "アレクサンドラ",
+        "アレキサンドラ"
+      ],
+      "tuttle": [
+        {
+          "name": "Alexandra",
+          "kana": "アレクサンドラ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アレクサンドラ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アレクサンド",
+        "source": "jmnedict",
+        "id": "5011483"
+      },
+      "dictionaryName": "Alexandra",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Alexandria",
+      "utVariants": [
+        "アレキサンドリア"
+      ],
+      "tuttle": [
+        {
+          "name": "Alexandria",
+          "kana": "アレクサンドリア",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アレクサンドリア"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Alexandria",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Alyssa",
+      "utVariants": [
+        "アリサ"
+      ],
+      "tuttle": [
+        {
+          "name": "Alyssa",
+          "kana": "アリッサ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アリッサ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アリッサ",
+        "source": "jmnedict",
+        "id": "5010810"
+      },
+      "dictionaryName": "Alyssa",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Andrea",
+      "utVariants": [
+        "アンドレア"
+      ],
+      "tuttle": [
+        {
+          "name": "Andrea",
+          "kana": "アンドリア",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アンドリア"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アンドレーア",
+        "source": "jmnedict",
+        "id": "5012001"
+      },
+      "dictionaryName": "Andrea",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Andrew",
+      "utVariants": [
+        "アンドリュー",
+        "アンドゥリュー"
+      ],
+      "tuttle": [
+        {
+          "name": "Andrew",
+          "kana": "アンドリュー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "アンドリュー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アンデレ",
+        "source": "jmnedict",
+        "id": "5011909"
+      },
+      "dictionaryName": "Andrew",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Andy",
+      "utVariants": [
+        "アンディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Andy",
+          "kana": "アンディ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "アンディ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アンディ",
+        "source": "jmnedict",
+        "id": "5011886"
+      },
+      "dictionaryName": "Andy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Anna",
+      "utVariants": [
+        "アンナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Anna",
+          "kana": "アナ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アンナ",
+        "source": "jmnedict",
+        "id": "5012036"
+      },
+      "dictionaryName": "Anna",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Ariana",
+      "utVariants": [
+        "アリアナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Ariana",
+          "kana": "エリアナ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エリアナ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Ariana",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Ashley",
+      "utVariants": [
+        "アッシュリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Ashley",
+          "kana": "アシュリー",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "アシュリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アシュリー",
+        "source": "jmnedict",
+        "id": "5009250"
+      },
+      "dictionaryName": "Ashley",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Audrey",
+      "utVariants": [
+        "アウドリ",
+        "オードリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Audrey",
+          "kana": "オードリー",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "オードリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "オードリー",
+        "source": "jmnedict",
+        "id": "5018895"
+      },
+      "dictionaryName": "Audrey",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Avery",
+      "utVariants": [
+        "アヴェリー",
+        "アベリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Avery",
+          "kana": "エイヴァリー",
+          "page": 1
+        },
+        {
+          "name": "Avery",
+          "kana": "エィヴェリー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "エイヴァリー",
+        "エィヴェリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エイヴリー",
+        "source": "jmnedict",
+        "id": "5016759"
+      },
+      "dictionaryName": "Avery",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Blake",
+      "utVariants": [
+        "ブレイク"
+      ],
+      "tuttle": [
+        {
+          "name": "Blake",
+          "kana": "ブレーク",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ブレーク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ブレーク",
+        "source": "jmnedict",
+        "id": "5072432"
+      },
+      "dictionaryName": "Blake",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Brady",
+      "utVariants": [
+        "ブラディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Brady",
+          "kana": "ブレイディ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ブレイディ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ブレーディ",
+        "source": "jmnedict",
+        "id": "5072442"
+      },
+      "dictionaryName": "Brady",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Brooke",
+      "utVariants": [
+        "ブルック",
+        "ブルーク"
+      ],
+      "tuttle": [
+        {
+          "name": "Brooke",
+          "kana": "ブルック",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ブルック"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ブルック",
+        "source": "ut-austin",
+        "label": "UT Austin · JOSHU name table",
+        "url": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=b"
+      },
+      "dictionaryName": "Brooke",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Cade",
+      "utVariants": [
+        "ケード"
+      ],
+      "tuttle": [
+        {
+          "name": "Cade",
+          "kana": "ケイド",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ケイド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ケード",
+        "source": "jmnedict",
+        "id": "5030682"
+      },
+      "dictionaryName": "Cade",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Caleb",
+      "utVariants": [
+        "カレブ"
+      ],
+      "tuttle": [
+        {
+          "name": "Caleb",
+          "kana": "ケイレブ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ケイレブ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ケイレブ",
+        "source": "jmnedict",
+        "id": "5030836"
+      },
+      "dictionaryName": "Caleb",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Cameron",
+      "utVariants": [
+        "カメロン",
+        "キャメロン"
+      ],
+      "tuttle": [
+        {
+          "name": "Cameron",
+          "kana": "キャメロン",
+          "page": 1
+        },
+        {
+          "name": "Cameron",
+          "kana": "キャメロン",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "キャメロン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "キャメロン",
+        "source": "jmnedict",
+        "id": "5025573"
+      },
+      "dictionaryName": "Cameron",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Carlos",
+      "utVariants": [
+        "カルロス"
+      ],
+      "tuttle": [
+        {
+          "name": "Carlos",
+          "kana": "カーロス",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "カーロス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "カーロス",
+        "source": "jmnedict",
+        "id": "5021098"
+      },
+      "dictionaryName": "Carlos",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Carmen",
+      "utVariants": [
+        "カルメン"
+      ],
+      "tuttle": [
+        {
+          "name": "Carmen",
+          "kana": "カーメン",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "カーメン"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Carmen",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Carolyn",
+      "utVariants": [
+        "カロリン",
+        "キャロライン",
+        "キャロリン"
+      ],
+      "tuttle": [
+        {
+          "name": "Carolyn",
+          "kana": "キャロリン",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "キャロリン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "キャロライン",
+        "source": "jmnedict",
+        "id": "5025617"
+      },
+      "dictionaryName": "Carolyn",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Casey",
+      "utVariants": [
+        "ケーシー"
+      ],
+      "tuttle": [
+        {
+          "name": "Casey",
+          "kana": "ケイシー",
+          "page": 1
+        },
+        {
+          "name": "Casey",
+          "kana": "ケイシー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ケイシー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ケーシー",
+        "source": "jmnedict",
+        "id": "5030650"
+      },
+      "dictionaryName": "Casey",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Celeste",
+      "utVariants": [
+        "セレステ"
+      ],
+      "tuttle": [
+        {
+          "name": "Celeste",
+          "kana": "セレスト",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "セレスト"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Celeste",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Cesar",
+      "utVariants": [
+        "セサル"
+      ],
+      "tuttle": [
+        {
+          "name": "Cesar",
+          "kana": "シーザー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "シーザー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "セーザル",
+        "source": "jmnedict",
+        "id": "5045634"
+      },
+      "dictionaryName": "Cesar",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Chad",
+      "utVariants": [
+        "チャド"
+      ],
+      "tuttle": [
+        {
+          "name": "Chad",
+          "kana": "チャッド",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "チャッド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "チャッド",
+        "source": "jmnedict",
+        "id": "5050585"
+      },
+      "dictionaryName": "Chad",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Chase",
+      "utVariants": [
+        "チェース"
+      ],
+      "tuttle": [
+        {
+          "name": "Chase",
+          "kana": "チェイス",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "チェイス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "チェイス",
+        "source": "jmnedict",
+        "id": "5049743"
+      },
+      "dictionaryName": "Chase",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Christy",
+      "utVariants": [
+        "クリスティー"
+      ],
+      "tuttle": [
+        {
+          "name": "Christy",
+          "kana": "クリスティ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "クリスティ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クリスティー",
+        "source": "jmnedict",
+        "id": "5027958"
+      },
+      "dictionaryName": "Christy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Christine",
+      "utVariants": [
+        "クリスティン",
+        "クリスティーン"
+      ],
+      "tuttle": [
+        {
+          "name": "Christine",
+          "kana": "クリスティーン",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "クリスティーン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クリスティーヌ",
+        "source": "jmnedict",
+        "id": "5027962"
+      },
+      "dictionaryName": "Christine",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Cindy",
+      "utVariants": [
+        "シンディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Cindy",
+          "kana": "シンディ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "シンディ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "シンディ",
+        "source": "jmnedict",
+        "id": "5040590"
+      },
+      "dictionaryName": "Cindy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Claudia",
+      "utVariants": [
+        "クラウディア"
+      ],
+      "tuttle": [
+        {
+          "name": "Claudia",
+          "kana": "クローディア",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "クローディア"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クラウディア",
+        "source": "jmnedict",
+        "id": "5027531"
+      },
+      "dictionaryName": "Cláudia",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Craig",
+      "utVariants": [
+        "クレッグ"
+      ],
+      "tuttle": [
+        {
+          "name": "Craig",
+          "kana": "クレーグ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "クレーグ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クレイグ",
+        "source": "jmnedict",
+        "id": "5028465"
+      },
+      "dictionaryName": "Craig",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Damian",
+      "utVariants": [
+        "ダミアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Damian",
+          "kana": "デイミアン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "デイミアン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ダミアン",
+        "source": "jmnedict",
+        "id": "5049289"
+      },
+      "dictionaryName": "Damian",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Damon",
+      "utVariants": [
+        "ダモン"
+      ],
+      "tuttle": [
+        {
+          "name": "Damon",
+          "kana": "デイモン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "デイモン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "デイモン",
+        "source": "jmnedict",
+        "id": "5053408"
+      },
+      "dictionaryName": "Damon",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Danielle",
+      "utVariants": [
+        "ダニエル"
+      ],
+      "tuttle": [
+        {
+          "name": "Danielle",
+          "kana": "ダニエール",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ダニエール"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ダニエル",
+        "source": "jmnedict",
+        "id": "5049138"
+      },
+      "dictionaryName": "Danielle",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "David",
+      "utVariants": [
+        "デービット",
+        "ダビデ"
+      ],
+      "tuttle": [
+        {
+          "name": "David",
+          "kana": "デビッド、デイヴィッド",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "デビッド",
+        "デイヴィッド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ダーヴィット",
+        "source": "jmnedict",
+        "id": "5048835"
+      },
+      "dictionaryName": "David",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Dennis",
+      "utVariants": [
+        "デニズ"
+      ],
+      "tuttle": [
+        {
+          "name": "Dennis",
+          "kana": "デニス",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "デニス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "デニス",
+        "source": "jmnedict",
+        "id": "5053661"
+      },
+      "dictionaryName": "Dennis",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Derek",
+      "utVariants": [
+        "ディレク",
+        "デリック",
+        "デリク",
+        "デレック",
+        "デレク"
+      ],
+      "tuttle": [
+        {
+          "name": "Derek",
+          "kana": "デレク",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "デレク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "デレック",
+        "source": "jmnedict",
+        "id": "5054355"
+      },
+      "dictionaryName": "Derek",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Desiree",
+      "utVariants": [
+        "デジレー"
+      ],
+      "tuttle": [
+        {
+          "name": "Desiree",
+          "kana": "デザリー",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "デザリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "デジレー",
+        "source": "jmnedict",
+        "id": "5053545"
+      },
+      "dictionaryName": "Desiree",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Dominic",
+      "utVariants": [
+        "ドミニック"
+      ],
+      "tuttle": [
+        {
+          "name": "Dominic",
+          "kana": "ドミニク",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ドミニク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ドミニク",
+        "source": "jmnedict",
+        "id": "5057026"
+      },
+      "dictionaryName": "Dominic",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Dominique",
+      "utVariants": [
+        "ドミニーク"
+      ],
+      "tuttle": [
+        {
+          "name": "Dominique",
+          "kana": "ドミニク",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ドミニク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ドミニック",
+        "source": "jmnedict",
+        "id": "5057033"
+      },
+      "dictionaryName": "Dominique",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Drake",
+      "utVariants": [
+        "ドゥレイク"
+      ],
+      "tuttle": [
+        {
+          "name": "Drake",
+          "kana": "ドレーク",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ドレーク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ドレイク",
+        "source": "jmnedict",
+        "id": "5057362"
+      },
+      "dictionaryName": "Drake",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Drew",
+      "utVariants": [
+        "ドゥルー"
+      ],
+      "tuttle": [
+        {
+          "name": "Drew",
+          "kana": "ドルー",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ドルー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ドリュー",
+        "source": "jmnedict",
+        "id": "5057231"
+      },
+      "dictionaryName": "Drew",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Eddie",
+      "utVariants": [
+        "エディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Eddie",
+          "kana": "エディ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "エディ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エディ",
+        "source": "jmnedict",
+        "id": "5017337"
+      },
+      "dictionaryName": "Eddie",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Elias",
+      "utVariants": [
+        "エリアス"
+      ],
+      "tuttle": [
+        {
+          "name": "Elias",
+          "kana": "イライアス",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "イライアス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "イライアス",
+        "source": "jmnedict",
+        "id": "5013494"
+      },
+      "dictionaryName": "Elias",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Emmanuel",
+      "utVariants": [
+        "エマヌエル"
+      ],
+      "tuttle": [
+        {
+          "name": "Emmanuel",
+          "kana": "イマニュエル",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "イマニュエル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エマヌエル",
+        "source": "jmnedict",
+        "id": "5017771"
+      },
+      "dictionaryName": "Emmanuel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Erin",
+      "utVariants": [
+        "エリン",
+        "エリーン"
+      ],
+      "tuttle": [
+        {
+          "name": "Erin",
+          "kana": "エリン",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エリン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エリン",
+        "source": "ut-austin",
+        "label": "UT Austin · JOSHU name table",
+        "url": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=e"
+      },
+      "dictionaryName": "Erin",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Esther",
+      "utVariants": [
+        "エッサー"
+      ],
+      "tuttle": [
+        {
+          "name": "Esther",
+          "kana": "エスター",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エスター"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エスター",
+        "source": "jmnedict",
+        "id": "5017041"
+      },
+      "dictionaryName": "Esther",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Eva",
+      "utVariants": [
+        "エバ",
+        "エヴァ"
+      ],
+      "tuttle": [
+        {
+          "name": "Eva",
+          "kana": "エヴァ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "エヴァ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エバ",
+        "source": "jmnedict",
+        "id": "5017544"
+      },
+      "dictionaryName": "Eva",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Evan",
+      "utVariants": [
+        "エバン",
+        "エヴァン"
+      ],
+      "tuttle": [
+        {
+          "name": "Evan",
+          "kana": "エバン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "エバン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "エバン",
+        "source": "jmnedict",
+        "id": "5017573"
+      },
+      "dictionaryName": "Evan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Fabian",
+      "utVariants": [
+        "ファビアン",
+        "ファービアーン",
+        "フェビアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Fabian",
+          "kana": "ファビアン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ファビアン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ファビアン",
+        "source": "jmnedict",
+        "id": "5068347"
+      },
+      "dictionaryName": "Fabian",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Fernando",
+      "utVariants": [
+        "フェルナンド",
+        "ファーナンド"
+      ],
+      "tuttle": [
+        {
+          "name": "Fernando",
+          "kana": "フェルナンド",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "フェルナンド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "フェルナンド",
+        "source": "jmnedict",
+        "id": "5069476"
+      },
+      "dictionaryName": "Fernando",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Francesca",
+      "utVariants": [
+        "フランチェスカ"
+      ],
+      "tuttle": [
+        {
+          "name": "Francesca",
+          "kana": "フランシスカ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "フランシスカ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "フランセスカ",
+        "source": "jmnedict",
+        "id": "5070618"
+      },
+      "dictionaryName": "Francesca",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Gabriel",
+      "utVariants": [
+        "ゲーブリエル",
+        "ガブリエル"
+      ],
+      "tuttle": [
+        {
+          "name": "Gabriel",
+          "kana": "ガブリエル",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ガブリエル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ゲイブリエル",
+        "source": "jmnedict",
+        "id": "5031412"
+      },
+      "dictionaryName": "Gabriel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Gabrielle",
+      "utVariants": [
+        "ガブリエール"
+      ],
+      "tuttle": [
+        {
+          "name": "Gabrielle",
+          "kana": "ガブリエル",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ガブリエル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ガブリエル",
+        "source": "jmnedict",
+        "id": "5024452"
+      },
+      "dictionaryName": "Gabrielle",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Gary",
+      "utVariants": [
+        "ゲリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Gary",
+          "kana": "ゲーリー",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ゲーリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ゲアリー",
+        "source": "jmnedict",
+        "id": "5031391"
+      },
+      "dictionaryName": "Gary",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Gavin",
+      "utVariants": [
+        "ガビン",
+        "ギャビン"
+      ],
+      "tuttle": [
+        {
+          "name": "Gavin",
+          "kana": "ギャビン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ギャビン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ギャビン",
+        "source": "jmnedict",
+        "id": "5026326"
+      },
+      "dictionaryName": "Gavin",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Grace",
+      "utVariants": [
+        "グレイス"
+      ],
+      "tuttle": [
+        {
+          "name": "Grace",
+          "kana": "グレース",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "グレース"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "グレイス",
+        "source": "jmnedict",
+        "id": "5030291"
+      },
+      "dictionaryName": "Grace",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Haley",
+      "utVariants": [
+        "ヘーリー",
+        "ヘイリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Haley",
+          "kana": "ヘイリー",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ヘイリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ヘイリー",
+        "source": "jmnedict",
+        "id": "5073865"
+      },
+      "dictionaryName": "Haley",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Hannah",
+      "utVariants": [
+        "ハンナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Hannah",
+          "kana": "ハナ",
+          "page": 1
+        }
+      ],
+      "preferredKana": [
+        "ハナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ハンナ",
+        "source": "jmnedict",
+        "id": "5062111"
+      },
+      "dictionaryName": "Hannah",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Hayden",
+      "utVariants": [
+        "ハイデン",
+        "ヘードン",
+        "ヘイドン",
+        "ヘイデン"
+      ],
+      "tuttle": [
+        {
+          "name": "Hayden",
+          "kana": "ヘイデン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ヘイデン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ヘイデン",
+        "source": "jmnedict",
+        "id": "5073832"
+      },
+      "dictionaryName": "Hayden",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Holly",
+      "utVariants": [
+        "ホーリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Holly",
+          "kana": "ホリー",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ホリー"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Holly",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Ian",
+      "utVariants": [
+        "イーアン",
+        "イアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Ian",
+          "kana": "イアン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "イアン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "イアン",
+        "source": "jmnedict",
+        "id": "5012378"
+      },
+      "dictionaryName": "Ian",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Imani",
+      "utVariants": [
+        "イマーニ"
+      ],
+      "tuttle": [
+        {
+          "name": "Imani",
+          "kana": "イマニ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "イマニ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Imani",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Israel",
+      "utVariants": [
+        "イスラエル",
+        "イズラエル"
+      ],
+      "tuttle": [
+        {
+          "name": "Israel",
+          "kana": "イスラエル",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "イスラエル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "イスラエル",
+        "source": "jmnedict",
+        "id": "5012893"
+      },
+      "dictionaryName": "Israel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Isaac",
+      "utVariants": [
+        "アイセック",
+        "イサク"
+      ],
+      "tuttle": [
+        {
+          "name": "Isaac",
+          "kana": "アイザック",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "アイザック"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "イサク",
+        "source": "jmnedict",
+        "id": "5012718"
+      },
+      "dictionaryName": "Isaac",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Ivan",
+      "utVariants": [
+        "イバン"
+      ],
+      "tuttle": [
+        {
+          "name": "Ivan",
+          "kana": "アイヴァン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "アイヴァン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "アイヴァン",
+        "source": "jmnedict",
+        "id": "5008749"
+      },
+      "dictionaryName": "Ivan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jacob",
+      "utVariants": [
+        "ジェイコブ",
+        "ヤコブ"
+      ],
+      "tuttle": [
+        {
+          "name": "Jacob",
+          "kana": "ジェイコブ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェイコブ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェーコブ",
+        "source": "jmnedict",
+        "id": "5040778"
+      },
+      "dictionaryName": "Jacob",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jake",
+      "utVariants": [
+        "ジェーク"
+      ],
+      "tuttle": [
+        {
+          "name": "Jake",
+          "kana": "ジェイク",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェイク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェイク",
+        "source": "jmnedict",
+        "id": "5040853"
+      },
+      "dictionaryName": "Jake",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "James",
+      "utVariants": [
+        "ジェームズ"
+      ],
+      "tuttle": [
+        {
+          "name": "James",
+          "kana": "ジェイムス",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェイムス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェームズ",
+        "source": "jmnedict",
+        "id": "5040800"
+      },
+      "dictionaryName": "James",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Janae",
+      "utVariants": [
+        "ジャネー"
+      ],
+      "tuttle": [
+        {
+          "name": "Janae",
+          "kana": "ジェネイ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ジェネイ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Janae",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jared",
+      "utVariants": [
+        "ジャレッド"
+      ],
+      "tuttle": [
+        {
+          "name": "Jared",
+          "kana": "ジェレッド",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェレッド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジャレド",
+        "source": "jmnedict",
+        "id": "5041778"
+      },
+      "dictionaryName": "Jared",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jason",
+      "utVariants": [
+        "ジェーソン"
+      ],
+      "tuttle": [
+        {
+          "name": "Jason",
+          "kana": "ジェイソン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェイソン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "イアソン",
+        "source": "jmnedict",
+        "id": "5012371"
+      },
+      "dictionaryName": "Jason",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jay",
+      "utVariants": [
+        "ジェイ",
+        "ジェー"
+      ],
+      "tuttle": [
+        {
+          "name": "Jay",
+          "kana": "ジェイ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェイ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェイ",
+        "source": "jmnedict",
+        "id": "5040850"
+      },
+      "dictionaryName": "Jay",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jesse",
+      "utVariants": [
+        "ジェッシー"
+      ],
+      "tuttle": [
+        {
+          "name": "Jesse",
+          "kana": "ジェシー",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジェシー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェシー",
+        "source": "jmnedict",
+        "id": "5040899"
+      },
+      "dictionaryName": "Jesse",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jessie",
+      "utVariants": [
+        "ジェッシー"
+      ],
+      "tuttle": [
+        {
+          "name": "Jessie",
+          "kana": "ジェシー",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ジェシー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジェシー",
+        "source": "jmnedict",
+        "id": "5040899"
+      },
+      "dictionaryName": "Jessie",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jesus",
+      "utVariants": [
+        "ヘスス"
+      ],
+      "tuttle": [
+        {
+          "name": "Jesus",
+          "kana": "ヘスース",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ヘスース"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジーザス",
+        "source": "jmnedict",
+        "id": "5040692"
+      },
+      "dictionaryName": "Jesús",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Joanna",
+      "utVariants": [
+        "ジョアンナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Joanna",
+          "kana": "ジョアナ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ジョアナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジョアンナ",
+        "source": "jmnedict",
+        "id": "5042257"
+      },
+      "dictionaryName": "Joanna",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Jordan",
+      "utVariants": [
+        "ジョーダン"
+      ],
+      "tuttle": [
+        {
+          "name": "Jordan",
+          "kana": "ジョーダン",
+          "page": 2
+        },
+        {
+          "name": "Jordan",
+          "kana": "ジョルダン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジョーダン",
+        "ジョルダン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジョーダン",
+        "source": "ut-austin",
+        "label": "UT Austin · JOSHU name table",
+        "url": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=j"
+      },
+      "dictionaryName": "Jordan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Joseph",
+      "utVariants": [
+        "ジョセフ",
+        "ヨセフ"
+      ],
+      "tuttle": [
+        {
+          "name": "Joseph",
+          "kana": "ジョセフ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジョセフ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジョセフ",
+        "source": "jmnedict",
+        "id": "5042311"
+      },
+      "dictionaryName": "Joseph",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Josue",
+      "utVariants": [
+        "ホスエ"
+      ],
+      "tuttle": [
+        {
+          "name": "Josue",
+          "kana": "ジョズエ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジョズエ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジョズエー",
+        "source": "jmnedict",
+        "id": "5745885"
+      },
+      "dictionaryName": "Josue",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Juan",
+      "utVariants": [
+        "ウアン",
+        "ユアン",
+        "ジュアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Juan",
+          "kana": "ワン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ワン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "フアン",
+        "source": "jmnedict",
+        "id": "5068639"
+      },
+      "dictionaryName": "Juan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Julian",
+      "utVariants": [
+        "フリアン"
+      ],
+      "tuttle": [
+        {
+          "name": "Julian",
+          "kana": "ジュリアン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ジュリアン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジュリアン",
+        "source": "jmnedict",
+        "id": "5042072"
+      },
+      "dictionaryName": "Julian",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Julie",
+      "utVariants": [
+        "ジユリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Julie",
+          "kana": "ジュリー",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ジュリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジュリー",
+        "source": "jmnedict",
+        "id": "5042059"
+      },
+      "dictionaryName": "Julie",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kara",
+      "utVariants": [
+        "カラ",
+        "カーラ"
+      ],
+      "tuttle": [
+        {
+          "name": "Kara",
+          "kana": "キャラ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "キャラ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Kara",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Karen",
+      "utVariants": [
+        "キャレン",
+        "カレン"
+      ],
+      "tuttle": [
+        {
+          "name": "Karen",
+          "kana": "カレン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "カレン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "カレン",
+        "source": "jmnedict",
+        "id": "5023590"
+      },
+      "dictionaryName": "Karen",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kate",
+      "utVariants": [
+        "ケート"
+      ],
+      "tuttle": [
+        {
+          "name": "Kate",
+          "kana": "ケイト",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ケイト"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ケイト",
+        "source": "jmnedict",
+        "id": "5030808"
+      },
+      "dictionaryName": "Kate",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Katie",
+      "utVariants": [
+        "ケーティー"
+      ],
+      "tuttle": [
+        {
+          "name": "Katie",
+          "kana": "ケイティ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ケイティ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "カティ",
+        "source": "jmnedict",
+        "id": "5022015"
+      },
+      "dictionaryName": "Katie",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kathleen",
+      "utVariants": [
+        "キャサリン"
+      ],
+      "tuttle": [
+        {
+          "name": "Kathleen",
+          "kana": "キャスリーン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "キャスリーン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "キャサリーン",
+        "source": "jmnedict",
+        "id": "5025458"
+      },
+      "dictionaryName": "Kathleen",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Katrina",
+      "utVariants": [
+        "カトリナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Katrina",
+          "kana": "カトリーナ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "カトリーナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "カトリナ",
+        "source": "jmnedict",
+        "id": "5022090"
+      },
+      "dictionaryName": "Katrina",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kayla",
+      "utVariants": [
+        "ケーラ"
+      ],
+      "tuttle": [
+        {
+          "name": "Kayla",
+          "kana": "ケイラ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ケイラ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Kayla",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kennedy",
+      "utVariants": [
+        "ケネディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Kennedy",
+          "kana": "ケネディ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ケネディ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Kennedy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kevin",
+      "utVariants": [
+        "ケビン",
+        "ケヴィン"
+      ],
+      "tuttle": [
+        {
+          "name": "Kevin",
+          "kana": "ケビン",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ケビン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クヴァン",
+        "source": "jmnedict",
+        "id": "5029021"
+      },
+      "dictionaryName": "Kevin",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kirsten",
+      "utVariants": [
+        "カーステン",
+        "カースティン"
+      ],
+      "tuttle": [
+        {
+          "name": "Kirsten",
+          "kana": "カーステン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "カーステン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "キールステン",
+        "source": "jmnedict",
+        "id": "5025007"
+      },
+      "dictionaryName": "Kirsten",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Kristen",
+      "utVariants": [
+        "クリステン",
+        "クリスティン"
+      ],
+      "tuttle": [
+        {
+          "name": "Kristen",
+          "kana": "クリステン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "クリステン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "クリステン",
+        "source": "jmnedict",
+        "id": "5027988"
+      },
+      "dictionaryName": "Kristen",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Levi",
+      "utVariants": [
+        "レヴィ"
+      ],
+      "tuttle": [
+        {
+          "name": "Levi",
+          "kana": "リーバイ",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "リーバイ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "リーヴァイ",
+        "source": "jmnedict",
+        "id": "5090766"
+      },
+      "dictionaryName": "Levi",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Liam",
+      "utVariants": [
+        "リアン",
+        "リアム"
+      ],
+      "tuttle": [
+        {
+          "name": "Liam",
+          "kana": "リアム",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "リアム"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ライアム",
+        "source": "jmnedict",
+        "id": "5088427"
+      },
+      "dictionaryName": "Liam",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Lucas",
+      "utVariants": [
+        "ルーカスン"
+      ],
+      "tuttle": [
+        {
+          "name": "Lucas",
+          "kana": "ルーカス",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ルーカス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ルーカス",
+        "source": "jmnedict",
+        "id": "5092236"
+      },
+      "dictionaryName": "Lucas",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Luke",
+      "utVariants": [
+        "ルーク",
+        "ルカ"
+      ],
+      "tuttle": [
+        {
+          "name": "Luke",
+          "kana": "ルーク",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "ルーク"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ルーク",
+        "source": "jmnedict",
+        "id": "5092242"
+      },
+      "dictionaryName": "Luke",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Madeline",
+      "utVariants": [
+        "マドライン"
+      ],
+      "tuttle": [
+        {
+          "name": "Madeline",
+          "kana": "マデライン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "マデライン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マデリーン",
+        "source": "jmnedict",
+        "id": "5081463"
+      },
+      "dictionaryName": "Madeline",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Makayla",
+      "utVariants": [
+        "マカイヤ",
+        "マカイラ"
+      ],
+      "tuttle": [
+        {
+          "name": "Makayla",
+          "kana": "マケイラ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "マケイラ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Makayla",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Manuel",
+      "utVariants": [
+        "マニュエル"
+      ],
+      "tuttle": [
+        {
+          "name": "Manuel",
+          "kana": "マヌエル",
+          "page": 4
+        }
+      ],
+      "preferredKana": [
+        "マヌエル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マヌエル",
+        "source": "jmnedict",
+        "id": "5081634"
+      },
+      "dictionaryName": "Manuel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Marco",
+      "utVariants": [
+        "マルコ",
+        "マーコ"
+      ],
+      "tuttle": [
+        {
+          "name": "Marco",
+          "kana": "マルコ",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "マルコ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マルコ",
+        "source": "jmnedict",
+        "id": "5082328"
+      },
+      "dictionaryName": "Marco",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Matthew",
+      "utVariants": [
+        "マシュー",
+        "マタイ"
+      ],
+      "tuttle": [
+        {
+          "name": "Matthew",
+          "kana": "マシュー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "マシュー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マシュウ",
+        "source": "jmnedict",
+        "id": "5080709"
+      },
+      "dictionaryName": "Matthew",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Mary",
+      "utVariants": [
+        "メアリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Mary",
+          "kana": "メリー、メアリー",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "メリー",
+        "メアリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "メアリ",
+        "source": "jmnedict",
+        "id": "5084687"
+      },
+      "dictionaryName": "Mary",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Maxwell",
+      "utVariants": [
+        "マックスウェル"
+      ],
+      "tuttle": [
+        {
+          "name": "Maxwell",
+          "kana": "マクスウェル",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "マクスウェル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マクスウェル",
+        "source": "jmnedict",
+        "id": "5080280"
+      },
+      "dictionaryName": "Maxwell",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Maya",
+      "utVariants": [
+        "マヤ"
+      ],
+      "tuttle": [
+        {
+          "name": "Maya",
+          "kana": "マイヤ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "マイヤ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マヤ",
+        "source": "jmnedict",
+        "id": "5081849"
+      },
+      "dictionaryName": "Maya",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Megan",
+      "utVariants": [
+        "メーガン",
+        "ミーガン"
+      ],
+      "tuttle": [
+        {
+          "name": "Megan",
+          "kana": "メーガン",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "メーガン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "メガン",
+        "source": "jmnedict",
+        "id": "5084826"
+      },
+      "dictionaryName": "Megan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Melissa",
+      "utVariants": [
+        "メリサ"
+      ],
+      "tuttle": [
+        {
+          "name": "Melissa",
+          "kana": "メリッサ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "メリッサ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "メリッサ",
+        "source": "jmnedict",
+        "id": "5085333"
+      },
+      "dictionaryName": "Melissa",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Mercedes",
+      "utVariants": [
+        "メルセデス",
+        "メーセデス"
+      ],
+      "tuttle": [
+        {
+          "name": "Mercedes",
+          "kana": "メルセデス",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "メルセデス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "マーセデス",
+        "source": "jmnedict",
+        "id": "5079571"
+      },
+      "dictionaryName": "Mercedes",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Michelle",
+      "utVariants": [
+        "ミッシェル"
+      ],
+      "tuttle": [
+        {
+          "name": "Michelle",
+          "kana": "ミシェル",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ミシェル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ミシェール",
+        "source": "jmnedict",
+        "id": "5083208"
+      },
+      "dictionaryName": "Michelle",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Mohammad",
+      "utVariants": [
+        "モハマド",
+        "マハマッド"
+      ],
+      "tuttle": [
+        {
+          "name": "Mohammad",
+          "kana": "モハメッド",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "モハメッド"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "モハマド",
+        "source": "jmnedict",
+        "id": "5086243"
+      },
+      "dictionaryName": "Mohammad",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Molly",
+      "utVariants": [
+        "モーリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Molly",
+          "kana": "モリー",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "モリー"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Molly",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Nathan",
+      "utVariants": [
+        "ネイサン"
+      ],
+      "tuttle": [
+        {
+          "name": "Nathan",
+          "kana": "ネーサン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ネーサン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ナタン",
+        "source": "jmnedict",
+        "id": "5057925"
+      },
+      "dictionaryName": "Nathan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Nicole",
+      "utVariants": [
+        "二コール"
+      ],
+      "tuttle": [
+        {
+          "name": "Nicole",
+          "kana": "ニコール",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ニコール"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ニコール",
+        "source": "jmnedict",
+        "id": "5058593"
+      },
+      "dictionaryName": "Nicole",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Owen",
+      "utVariants": [
+        "オーウェン"
+      ],
+      "tuttle": [
+        {
+          "name": "Owen",
+          "kana": "オーエン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "オーエン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "オーウェン",
+        "source": "jmnedict",
+        "id": "5018702"
+      },
+      "dictionaryName": "Owen",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Paige",
+      "utVariants": [
+        "ページ"
+      ],
+      "tuttle": [
+        {
+          "name": "Paige",
+          "kana": "ペイジ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ペイジ"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Paige",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Rachel",
+      "utVariants": [
+        "レイチェル"
+      ],
+      "tuttle": [
+        {
+          "name": "Rachel",
+          "kana": "レーチェル",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "レーチェル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "レイチェル",
+        "source": "jmnedict",
+        "id": "5093580"
+      },
+      "dictionaryName": "Rachel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Randy",
+      "utVariants": [
+        "ランディー"
+      ],
+      "tuttle": [
+        {
+          "name": "Randy",
+          "kana": "ランディ",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ランディ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ランディー",
+        "source": "jmnedict",
+        "id": "5090381"
+      },
+      "dictionaryName": "Randy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Raquel",
+      "utVariants": [
+        "ラクエル",
+        "ラケル"
+      ],
+      "tuttle": [
+        {
+          "name": "Raquel",
+          "kana": "ラケル",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "ラケル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ラクウェル",
+        "source": "jmnedict",
+        "id": "5088879"
+      },
+      "dictionaryName": "Raquel",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Rebecca",
+      "utVariants": [
+        "リベカ",
+        "レベッカ"
+      ],
+      "tuttle": [
+        {
+          "name": "Rebecca",
+          "kana": "レベッカ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "レベッカ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "レベッカ",
+        "source": "jmnedict",
+        "id": "5094314"
+      },
+      "dictionaryName": "Rebecca",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Riley",
+      "utVariants": [
+        "ライリ",
+        "ライリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Riley",
+          "kana": "ライリー",
+          "page": 2
+        },
+        {
+          "name": "Riley",
+          "kana": "ライリー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ライリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "リライ",
+        "source": "jmnedict",
+        "id": "5091924"
+      },
+      "dictionaryName": "Riley",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Roberto",
+      "utVariants": [
+        "ロべルト",
+        "ロベート"
+      ],
+      "tuttle": [
+        {
+          "name": "Roberto",
+          "kana": "ロベルト",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ロベルト"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ロベルト",
+        "source": "jmnedict",
+        "id": "5095805"
+      },
+      "dictionaryName": "Roberto",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Sarah",
+      "utVariants": [
+        "サラ"
+      ],
+      "tuttle": [
+        {
+          "name": "Sarah",
+          "kana": "サラ、セーラ",
+          "page": 2
+        }
+      ],
+      "preferredKana": [
+        "サラ",
+        "セーラ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "サラ",
+        "source": "jmnedict",
+        "id": "5035488"
+      },
+      "dictionaryName": "Sarah",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Sean",
+      "utVariants": [
+        "シェーン",
+        "シェイン",
+        "ショーン"
+      ],
+      "tuttle": [
+        {
+          "name": "Sean",
+          "kana": "ショーン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ショーン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ショーン",
+        "source": "jmnedict",
+        "id": "5040122"
+      },
+      "dictionaryName": "Sean",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Serena",
+      "utVariants": [
+        "セリナ"
+      ],
+      "tuttle": [
+        {
+          "name": "Serena",
+          "kana": "セリーナ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "セリーナ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "セレーナ",
+        "source": "jmnedict",
+        "id": "5046337"
+      },
+      "dictionaryName": "Serena",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Sergio",
+      "utVariants": [
+        "サージオ"
+      ],
+      "tuttle": [
+        {
+          "name": "Sergio",
+          "kana": "セルジオ",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "セルジオ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "セルジオ",
+        "source": "jmnedict",
+        "id": "5046257"
+      },
+      "dictionaryName": "Sergio",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Shane",
+      "utVariants": [
+        "シェエン",
+        "シェーン"
+      ],
+      "tuttle": [
+        {
+          "name": "Shane",
+          "kana": "シェーン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "シェーン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "シェーン",
+        "source": "ut-austin",
+        "label": "UT Austin · JOSHU name table",
+        "url": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=s"
+      },
+      "dictionaryName": "Shane",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Shania",
+      "utVariants": [
+        "シャナイア"
+      ],
+      "tuttle": [
+        {
+          "name": "Shania",
+          "kana": "シャニア",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "シャニア"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Shania",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Stacy",
+      "utVariants": [
+        "ステーシー"
+      ],
+      "tuttle": [
+        {
+          "name": "Stacy",
+          "kana": "ステイシー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ステイシー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ステイシー",
+        "source": "jmnedict",
+        "id": "5043963"
+      },
+      "dictionaryName": "Stacy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Steven",
+      "utVariants": [
+        "スティーブン"
+      ],
+      "tuttle": [
+        {
+          "name": "Steven",
+          "kana": "スティーヴン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "スティーヴン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "スティーヴン",
+        "source": "jmnedict",
+        "id": "5043896"
+      },
+      "dictionaryName": "Steven",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Taylor",
+      "utVariants": [
+        "タイラー"
+      ],
+      "tuttle": [
+        {
+          "name": "Taylor",
+          "kana": "テイラー",
+          "page": 3
+        },
+        {
+          "name": "Taylor",
+          "kana": "テイラー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "テイラー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "テーラー",
+        "source": "jmnedict",
+        "id": "5051894"
+      },
+      "dictionaryName": "Taylor",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Terrell",
+      "utVariants": [
+        "テレル",
+        "テレール"
+      ],
+      "tuttle": [
+        {
+          "name": "Terrell",
+          "kana": "テレル",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "テレル"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "テレル",
+        "source": "jmnedict",
+        "id": "5052760"
+      },
+      "dictionaryName": "Terrell",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Thomas",
+      "utVariants": [
+        "トーマス"
+      ],
+      "tuttle": [
+        {
+          "name": "Thomas",
+          "kana": "トマス",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "トマス"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "トーマス",
+        "source": "jmnedict",
+        "id": "5054506"
+      },
+      "dictionaryName": "Thomas",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Timothy",
+      "utVariants": [
+        "ティムシー",
+        "ティモシー"
+      ],
+      "tuttle": [
+        {
+          "name": "Timothy",
+          "kana": "ティモシー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ティモシー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ティモシー",
+        "source": "jmnedict",
+        "id": "5052147"
+      },
+      "dictionaryName": "Timothy",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Tori",
+      "utVariants": [
+        "トーリ",
+        "トーリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Tori",
+          "kana": "トーリ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "トーリ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "トリ",
+        "source": "jmnedict",
+        "id": "5055558"
+      },
+      "dictionaryName": "Tori",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Trent",
+      "utVariants": [
+        "トレント",
+        "トゥレント"
+      ],
+      "tuttle": [
+        {
+          "name": "Trent",
+          "kana": "トレント",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "トレント"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "トレント",
+        "source": "ut-austin",
+        "label": "UT Austin · JOSHU name table",
+        "url": "https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php?l=t"
+      },
+      "dictionaryName": "Trent",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Trevor",
+      "utVariants": [
+        "トレバー"
+      ],
+      "tuttle": [
+        {
+          "name": "Trevor",
+          "kana": "トレヴァー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "トレヴァー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "トレバー",
+        "source": "jmnedict",
+        "id": "5055937"
+      },
+      "dictionaryName": "Trevor",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Trey",
+      "utVariants": [
+        "トゥレイ",
+        "トレイ"
+      ],
+      "tuttle": [
+        {
+          "name": "Trey",
+          "kana": "トレイ",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "トレイ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "トレイ",
+        "source": "jmnedict",
+        "id": "5055849"
+      },
+      "dictionaryName": "Trey",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Tristan",
+      "utVariants": [
+        "テゥリスタン"
+      ],
+      "tuttle": [
+        {
+          "name": "Tristan",
+          "kana": "トリスタン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "トリスタン"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Tristan",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Tucker",
+      "utVariants": [
+        "タッカー"
+      ],
+      "tuttle": [
+        {
+          "name": "Tucker",
+          "kana": "タカー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "タカー"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Tucker",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Valerie",
+      "utVariants": [
+        "バレリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Valerie",
+          "kana": "ヴァレリー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ヴァレリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "バレリー",
+        "source": "jmnedict",
+        "id": "5063788"
+      },
+      "dictionaryName": "Valerie",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Vanessa",
+      "utVariants": [
+        "ヴァネッサ",
+        "バネッサ"
+      ],
+      "tuttle": [
+        {
+          "name": "Vanessa",
+          "kana": "ヴァネッサ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ヴァネッサ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "バネッサ",
+        "source": "jmnedict",
+        "id": "5063182"
+      },
+      "dictionaryName": "Vanessa",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Veronica",
+      "utVariants": [
+        "ベロニカ"
+      ],
+      "tuttle": [
+        {
+          "name": "Veronica",
+          "kana": "ヴェロニカ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ヴェロニカ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ベロニカ",
+        "source": "jmnedict",
+        "id": "5075564"
+      },
+      "dictionaryName": "Verónica",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Victor",
+      "utVariants": [
+        "ビクター"
+      ],
+      "tuttle": [
+        {
+          "name": "Victor",
+          "kana": "ヴィクター",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ヴィクター"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ビクター",
+        "source": "jmnedict",
+        "id": "5066330"
+      },
+      "dictionaryName": "Víctor",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Victoria",
+      "utVariants": [
+        "ビクトリア",
+        "ヴィクトリア"
+      ],
+      "tuttle": [
+        {
+          "name": "Victoria",
+          "kana": "ビクトリア",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ビクトリア"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ビクトリア",
+        "source": "jmnedict",
+        "id": "5066336"
+      },
+      "dictionaryName": "Victoria",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Vincent",
+      "utVariants": [
+        "ビンセント",
+        "ヴィンセント"
+      ],
+      "tuttle": [
+        {
+          "name": "Vincent",
+          "kana": "ヴィンセント",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ヴィンセント"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "バンサン",
+        "source": "jmnedict",
+        "id": "5063927"
+      },
+      "dictionaryName": "Vincent",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Wesley",
+      "utVariants": [
+        "ウェスリー",
+        "ウエスリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Wesley",
+          "kana": "ウェスリー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ウェスリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ウェスリー",
+        "source": "jmnedict",
+        "id": "5014978"
+      },
+      "dictionaryName": "Wesley",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Whitney",
+      "utVariants": [
+        "ウィットニー",
+        "ホイットニー"
+      ],
+      "tuttle": [
+        {
+          "name": "Whitney",
+          "kana": "ホイットニー",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ホイットニー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ホィットニー",
+        "source": "jmnedict",
+        "id": "5076805"
+      },
+      "dictionaryName": "Whitney",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Yesenia",
+      "utVariants": [
+        "イエセニア",
+        "イエセニャ"
+      ],
+      "tuttle": [
+        {
+          "name": "Yesenia",
+          "kana": "ヤセニア",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ヤセニア"
+      ],
+      "exists": false,
+      "previousDefault": null,
+      "dictionaryName": "Yesenia",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Zachary",
+      "utVariants": [
+        "ザッカリー"
+      ],
+      "tuttle": [
+        {
+          "name": "Zachary",
+          "kana": "ザカリー",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ザカリー"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ザカリ",
+        "source": "jmnedict",
+        "id": "5036783"
+      },
+      "dictionaryName": "Zachary",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Zane",
+      "utVariants": [
+        "ザーン",
+        "ゼーン"
+      ],
+      "tuttle": [
+        {
+          "name": "Zane",
+          "kana": "ゼイン",
+          "page": 5
+        }
+      ],
+      "preferredKana": [
+        "ゼイン"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ジーン",
+        "source": "jmnedict",
+        "id": "5040739"
+      },
+      "dictionaryName": "Zane",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    },
+    {
+      "name": "Zoe",
+      "utVariants": [
+        "ゾイ"
+      ],
+      "tuttle": [
+        {
+          "name": "Zoe",
+          "kana": "ゾーイ",
+          "page": 3
+        }
+      ],
+      "preferredKana": [
+        "ゾーイ"
+      ],
+      "exists": true,
+      "previousDefault": {
+        "kana": "ゾーイ",
+        "source": "jmnedict",
+        "id": "5745048"
+      },
+      "dictionaryName": "Zoe",
+      "appliedDate": "2026-12-05",
+      "currentStatus": "applied"
+    }
+  ],
+  "dictionaryRecordsAtDecision": 4826,
+  "currentStatus": {
+    "asOf": "2026-12-05",
+    "status": "completed",
+    "appliedNames": 156,
+    "note": "All 156 Tuttle preferences are applied. The overall source review is closed; all remaining pending candidates were dropped by the user."
+  }
+}

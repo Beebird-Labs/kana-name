@@ -5,6 +5,11 @@ const examples=[['kurisutofa:','クリストファー'],['e-ma','エマ'],['joan
 for(const [r,k] of examples)assert.equal(fromRomaji(r).kana,k,r);
 assert.ok(fromRomaji('chr!s').error);assert.equal(fromRomaji('chr!s').kana,'');
 assert.equal(toRomaji('クリストファー'),'kurisutofā');assert.equal(toRomaji('アンナ'),'anna');assert.equal(toRomaji('シンヤ'),"shin'ya");assert.equal(toRomaji('マッチャ'),'matcha');assert.equal(breakdown('シャーロット').length,5);
+// Read the documented small-vowel variant as cha; keep full-sized ア separate.
+assert.equal(toRomaji('クリスチァン'),'kurisuchan');
+assert.equal(toRomaji('クリスチャン'),'kurisuchan');
+assert.equal(toRomaji('クリスチアン'),'kurisuchian');
+assert.deepEqual(breakdown('チァ'),[{kana:'チァ',romaji:'cha'}]);
 assert.equal(normalize('João'),'joao');assert.equal(normalize('JOSÉ'),'jose');
 assert.ok(guessName('').error);assert.ok(guessName('A<script>').error);assert.equal(guessName('Peña','es').kana,'ペニャ');assert.equal(guessName('Fernanda','pt_BR').kana,'フェルナンダ');assert.notEqual(guessName('Josa','es').kana,guessName('Josa','pt_BR').kana);
 const names=JSON.parse(readFileSync('./dist/names.json'));const meta=JSON.parse(readFileSync('./dist/meta.json'));
@@ -12,4 +17,9 @@ assert.equal(names.length,meta.records);assert.ok(names.length>4000);const keys=
 for(const n of names){assert.ok(!keys.has(normalize(n.name)));keys.add(normalize(n.name));assert.ok(n.variants.length);for(const v of n.variants){assert.match(v.kana,/^[ァ-ヺー・]+$/);assert.ok(v.source);assert.ok(v.id||v.url)}for(const l of n.languages)assert.ok(['en','es','pt_BR'].includes(l))}
 for(const l of ['en','es','pt_BR'])assert.equal(meta.languageCounts[l],names.filter(n=>n.languages.includes(l)).length);
 for(const [name,k] of [['Emma','エマ'],['Christopher','クリストファー'],['José','ホセ'],['João','ジョアン'],['Matheus','マテウス']])assert.ok(names.find(n=>normalize(n.name)===normalize(name))?.variants.some(v=>v.kana===k));
+// Preserve the user's Tuttle preference, including names with older dictionary alternatives.
+for(const [name,k] of [['Anna','アナ'],['Gabriel','ガブリエル'],['Jared','ジェレッド'],['Alexandria','アレクサンドリア'],['Tucker','タカー']]){
+ const row=names.find(n=>normalize(n.name)===normalize(name));assert.equal(row?.variants[0].kana,k,name);assert.equal(row.variants[0].source,'tuttle',name);
+}
+assert.deepEqual(names.find(n=>n.name==='Jared').aliases,['Jarred','Jarod']);
 console.log(`Passed romaji, pronunciation rules, and source integrity checks for ${names.length} name records.`);

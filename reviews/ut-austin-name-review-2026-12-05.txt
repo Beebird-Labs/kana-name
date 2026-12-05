@@ -1,0 +1,246 @@
+KANA NAME - NAME REVIEW CLOSED
+Updated: 2026-12-05
+
+FINAL STATUS
+  ADDED TO THE DICTIONARY          193 names
+  DROPPED FROM CONSIDERATION     1,409 names
+  EXCLUDED FULL NAME                 1 entry
+  STILL PENDING                      0 names
+  ORIGINAL REVIEW TOTAL          1,603 names
+  CURRENT APP DICTIONARY         4,954 names
+
+DECISION
+  The user dropped all remaining pending/on-hold candidates as irrelevant
+  to the app scope. No more verification or import work is planned for them.
+  Historical evidence is retained in the companion JSON for traceability;
+  it is not an active consideration list.
+
+COMPLETED ADDITIONS
+  48 names from the first recommended batch.
+  17 further names using Tuttle where the sources disagree.
+  128 further names using UT Austin, accepted without requiring a second source.
+  Total: 193 names added from this review.
+
+APPLIED SOURCE PREFERENCE
+  Tuttle remains preferred for all 156 UT/Tuttle disagreements across new
+  and existing dictionary entries. This overlaps the added-name total.
+  Other independently documented dictionary alternatives remain available.
+  Jared retains the aliases Jarred and Jarod; Sophia remains separate from Sofía.
+
+DROPPED CANDIDATES - NO FURTHER ACTION
+  21 previously held for source text or pronunciation concerns.
+  431 previously held for given-name-use verification.
+  126 previously held for a surname scope decision.
+  831 previously awaiting independent name/reading evidence.
+  All 1,409 are dropped, including the former surname on-hold group.
+
+EXCLUDED FULL NAME
+  Vin Diesel remains excluded as a full name of a particular person.
+
+RELATED RECORDS
+  ut-austin-name-review-2026-12-05.json - closed status and archived evidence
+  tuttle-spelling-decisions-2026-12-05.txt - completed Tuttle spelling decisions
+  scripts/inputs/supplement.json - accepted name/spelling pairs for refreshes
+
+ACCEPTED NAMES IN THE DICTIONARY (193)
+  Format: name | current preferred spelling | source
+
+Aiden | エイデン | UT Austin · JOSHU name table
+Alaina | アライナ | UT Austin · JOSHU name table
+Alexandria | アレクサンドリア | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Alexie | アレクシー | UT Austin · JOSHU name table
+Aliyah | アリーヤ | UT Austin · JOSHU name table
+Alma | アルマ | UT Austin · JOSHU name table
+Angus | アンガス | UT Austin · JOSHU name table
+Antonette | アントワネット | UT Austin · JOSHU name table
+Anya | アンヤ | UT Austin · JOSHU name table
+April | エイプリル | UT Austin · JOSHU name table
+Aracely | アラセリー | UT Austin · JOSHU name table
+Ariana | エリアナ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Arjun | アルジュン | UT Austin · JOSHU name table
+Arnoldo | アノールド | UT Austin · JOSHU name table
+Austin | オースティン | UT Austin · JOSHU name table
+Barney | バーニー | UT Austin · JOSHU name table
+Baron | バロン | UT Austin · JOSHU name table
+Barrett | バレット | UT Austin · JOSHU name table
+Barry | バリー | UT Austin · JOSHU name table
+Becky | ベッキー | UT Austin · JOSHU name table
+Belle | ベル | UT Austin · JOSHU name table
+Bennett | ベネット | UT Austin · JOSHU name table
+Bethany | ベサニー | UT Austin · JOSHU name table
+Bill | ビル | UT Austin · JOSHU name table
+Blair | ブレア | UT Austin · JOSHU name table
+Brad | ブラッド | UT Austin · JOSHU name table
+Brandon | ブランドン | UT Austin · JOSHU name table
+Branson | ブランソン | UT Austin · JOSHU name table
+Brenna | ブレナ | UT Austin · JOSHU name table
+Briana | ブリアナ | UT Austin · JOSHU name table
+Brittany | ブリッタニー | UT Austin · JOSHU name table
+Brock | ブロック | UT Austin · JOSHU name table
+Brook | ブルック | UT Austin · JOSHU name table
+Brooke | ブルック | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Brown | ブラウン | UT Austin · JOSHU name table
+Bryant | ブライアント | UT Austin · JOSHU name table
+Buford | ビュフォード | UT Austin · JOSHU name table
+Caden | ケイデン | UT Austin · JOSHU name table
+Carlton | カールトン | UT Austin · JOSHU name table
+Carly | カーリー | UT Austin · JOSHU name table
+Carmen | カーメン | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Carson | カーソン | UT Austin · JOSHU name table
+Cassidy | キャシディー | UT Austin · JOSHU name table
+Catalina | カタリーナ | UT Austin · JOSHU name table
+Cayla | ケイラ | UT Austin · JOSHU name table
+Celeste | セレスト | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Chelsea | チェルシー | UT Austin · JOSHU name table
+Clark | クラーク | UT Austin · JOSHU name table
+Clay | クレイ | UT Austin · JOSHU name table
+Clayton | クレイトン | UT Austin · JOSHU name table
+Cleo | クレオ | UT Austin · JOSHU name table
+Clinton | クリントン | UT Austin · JOSHU name table
+Colin | コリン | UT Austin · JOSHU name table
+Collin | コリン | UT Austin · JOSHU name table
+Colt | コルト | UT Austin · JOSHU name table
+Colton | コルトン | UT Austin · JOSHU name table
+Cooper | クーパー | UT Austin · JOSHU name table
+Cora | コラ | UT Austin · JOSHU name table
+Cornell | コーネル | UT Austin · JOSHU name table
+Dakota | ダコタ | UT Austin · JOSHU name table
+Dallas | ダラス | UT Austin · JOSHU name table
+Damion | ダミオン | UT Austin · JOSHU name table
+Darian | ダリアン | UT Austin · JOSHU name table
+Darrell | ダレル | UT Austin · JOSHU name table
+Darrin | ダリン | UT Austin · JOSHU name table
+Debbie | デビー | UT Austin · JOSHU name table
+Deborah | デボラ | UT Austin · JOSHU name table
+Delores | デロレス | UT Austin · JOSHU name table
+Demarcus | ディマーカス | UT Austin · JOSHU name table
+Destinee | デスティニー | UT Austin · JOSHU name table
+Domenica | ドメニカ | UT Austin · JOSHU name table
+Ebony | エボニー | UT Austin · JOSHU name table
+Elinore | エリノア | UT Austin · JOSHU name table
+Elliott | エリオット | UT Austin · JOSHU name table
+Emory | エモリー | UT Austin · JOSHU name table
+Eric | エリック | UT Austin · JOSHU name table
+Erin | エリン | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 1
+Estevan | エステバン | UT Austin · JOSHU name table
+Ezequiel | イゼキアル | UT Austin · JOSHU name table
+Ford | フォード | UT Austin · JOSHU name table
+Francisca | フランシスカ | UT Austin · JOSHU name table
+Frankie | フランキー | UT Austin · JOSHU name table
+Franklin | フランクリン | UT Austin · JOSHU name table
+Gardner | ガードナー | UT Austin · JOSHU name table
+Garrison | ギャリソン | UT Austin · JOSHU name table
+Gia | ジア | UT Austin · JOSHU name table
+Gideon | ギデオン | UT Austin · JOSHU name table
+Golden | ゴールデン | UT Austin · JOSHU name table
+Grayson | グレイソン | UT Austin · JOSHU name table
+Harrison | ハリソン | UT Austin · JOSHU name table
+Holly | ホリー | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Homero | オメロ | UT Austin · JOSHU name table
+Houston | ヒューストン | UT Austin · JOSHU name table
+Howell | ホーウェル | UT Austin · JOSHU name table
+Imani | イマニ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Isadore | イザドール | UT Austin · JOSHU name table
+Jairo | ハイロ | UT Austin · JOSHU name table
+Janae | ジェネイ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Jaren | ジャレン | UT Austin · JOSHU name table
+Jayme | ジェイミー | UT Austin · JOSHU name table
+Jennie | ジェニー | UT Austin · JOSHU name table
+Jody | ジョディー | UT Austin · JOSHU name table
+Jordan | ジョーダン | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Kacie | ケイシー | UT Austin · JOSHU name table
+Kaitlin | ケートリン | UT Austin · JOSHU name table
+Kaleb | カレブ | UT Austin · JOSHU name table
+Kara | キャラ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Katelyn | ケートラン | UT Austin · JOSHU name table
+Kayla | ケイラ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Kelli | ケリー | UT Austin · JOSHU name table
+Kelsey | ケルシー | UT Austin · JOSHU name table
+Kendall | ケンダル | UT Austin · JOSHU name table
+Kennedy | ケネディ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Kenton | ケントン | UT Austin · JOSHU name table
+Kimberly | キンバリー | UT Austin · JOSHU name table
+Krista | クリスタ | UT Austin · JOSHU name table
+Kristine | クリスティン | UT Austin · JOSHU name table
+Kylee | カイリー | UT Austin · JOSHU name table
+Lance | ランス | UT Austin · JOSHU name table
+Lauryn | ローリン | UT Austin · JOSHU name table
+Lila | リラ | UT Austin · JOSHU name table
+Lilliana | リリアナ | UT Austin · JOSHU name table
+Lilly | リリー | UT Austin · JOSHU name table
+Lincoln | リンカン | UT Austin · JOSHU name table
+Logan | ローガン | UT Austin · JOSHU name table
+Luther | ルーサー | UT Austin · JOSHU name table
+Mac | マック | UT Austin · JOSHU name table
+Mack | マック | UT Austin · JOSHU name table
+Madison | マディソン | UT Austin · JOSHU name table
+Madisyn | マディスン | UT Austin · JOSHU name table
+Maggie | マギー | UT Austin · JOSHU name table
+Makayla | マケイラ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Mariam | マリアム | UT Austin · JOSHU name table
+Marissa | マリッサ | UT Austin · JOSHU name table
+Marquise | マルクィーズ | UT Austin · JOSHU name table
+McKenzie | マッケンジー | UT Austin · JOSHU name table
+Meagan | ミーガン | UT Austin · JOSHU name table
+Mikayla | ミケイラ | UT Austin · JOSHU name table
+Miranda | ミランダ | UT Austin · JOSHU name table
+Molly | モリー | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Monroe | モンロー | UT Austin · JOSHU name table
+Murphy | マーフィー | UT Austin · JOSHU name table
+Nakia | ナキア | UT Austin · JOSHU name table
+Nash | ナッシュ | UT Austin · JOSHU name table
+Neha | ネハ | UT Austin · JOSHU name table
+Newton | ニュートン | UT Austin · JOSHU name table
+Paige | ペイジ | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 2
+Parker | パーカー | UT Austin · JOSHU name table
+Preston | プレストン | UT Austin · JOSHU name table
+Rachelle | ラシェル | UT Austin · JOSHU name table
+Rafaela | ラファエラ | UT Austin · JOSHU name table
+Rahul | ラフル | UT Austin · JOSHU name table
+Raina | レイナ | UT Austin · JOSHU name table
+Reagan | レーガン | UT Austin · JOSHU name table
+Rebeka | リベカ | UT Austin · JOSHU name table
+Reed | リード | UT Austin · JOSHU name table
+Reese | リース | UT Austin · JOSHU name table
+Reyna | レイナ | UT Austin · JOSHU name table
+Rhianna | リアナ | UT Austin · JOSHU name table
+Rhonda | ロンダ | UT Austin · JOSHU name table
+Rochelle | ロチェル | UT Austin · JOSHU name table
+Rogelio | ロジェリオ | UT Austin · JOSHU name table
+Rogers | ロジャース | UT Austin · JOSHU name table
+Roman | ローマン | UT Austin · JOSHU name table
+Roosevelt | ルーズベルト | UT Austin · JOSHU name table
+Rose | ローズ | UT Austin · JOSHU name table
+Sammie | サミー | UT Austin · JOSHU name table
+Santos | サントス | UT Austin · JOSHU name table
+Sarai | サライ | UT Austin · JOSHU name table
+Scot | スコット | UT Austin · JOSHU name table
+Scottie | スコッティー | UT Austin · JOSHU name table
+Shane | シェーン | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 5
+Shania | シャニア | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 3
+Shannon | シャノン | UT Austin · JOSHU name table
+Shelby | シェルビー | UT Austin · JOSHU name table
+Skylar | スカイラー | UT Austin · JOSHU name table
+Sophia | ソフィア | UT Austin · JOSHU name table
+Spencer | スペンサー | UT Austin · JOSHU name table
+Stephany | ステファニー | UT Austin · JOSHU name table
+Sterling | スターリング | UT Austin · JOSHU name table
+Tevin | テヴィン | UT Austin · JOSHU name table
+Thalia | タリーア | UT Austin · JOSHU name table
+Tiffany | ティファニー | UT Austin · JOSHU name table
+Trent | トレント | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 5
+Tristan | トリスタン | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 5
+Troy | トロイ | UT Austin · JOSHU name table
+Tucker | タカー | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 5
+Ty | タイ | UT Austin · JOSHU name table
+Tyrell | タイレル | UT Austin · JOSHU name table
+Ward | ワード | UT Austin · JOSHU name table
+Washington | ワシントン | UT Austin · JOSHU name table
+Willow | ウィロー | UT Austin · JOSHU name table
+Yesenia | ヤセニア | Tuttle · Japanese Hiragana & Katakana for Beginners, p. 3
+
+SOURCES
+UT Austin: https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php
+Tuttle: https://tuttlepublishing.com/content/docs/9784805311448/600%20Common%20Names.pdf
+JMnedict: https://www.edrdg.org/pub/Nihongo/JMnedict.xml.gz
+

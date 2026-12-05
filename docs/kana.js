@@ -10,6 +10,17 @@ Object.assign(map,{wo:'ヲ',who:'ウォ',si:'シ',ci:'シ',sya:'シャ',syu:'シ
 // The foreign-sound keys di/du deliberately take precedence over historical ヂ/ヅ.
 const keys=Object.keys(map).sort((a,b)=>b.length-a.length);
 export const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+export function filterKana(input){
+ const query=input.normalize('NFKC').toLowerCase().trim();
+ const rows=[...Object.values(charts).flat().filter(Boolean),...specials];
+ if(!query)return rows;
+ return rows.filter(([romaji,kana])=>{
+  const readings=[...romaji.toLowerCase().split(/[ ()]+/),...Object.keys(map).filter(key=>map[key]===kana)];
+  if(kana==='ー')readings.push('-', 'long');
+  if(kana==='・')readings.push('.', '·');
+  return kana.startsWith(query)||readings.some(reading=>reading.startsWith(query));
+ });
+}
 export function fromRomaji(input){
  const s=input.toLowerCase().normalize('NFKC').replace(/[āīūēō]/g,c=>({ā:'a:',ī:'i:',ū:'u:',ē:'e:',ō:'o:'}[c])).replace(/[\s-]+/g,'');
  let kana='',i=0;
@@ -28,7 +39,9 @@ export function fromRomaji(input){
 }
 const reverse={};
 for(const group of Object.values(charts))for(const row of group)if(row&&!reverse[row[1]])reverse[row[1]]=row[0].split(' ')[0].replace('*','');
-Object.assign(reverse,{'ヂ':'ji','ヅ':'zu','ヲ':'o','ァ':'a','ィ':'i','ゥ':'u','ェ':'e','ォ':'o','ャ':'ya','ュ':'yu','ョ':'yo','ヴ':'vu','ー':'long','・':'·','ッ':'pause'});
+// Legacy チァ represents チャ, as in クリスチァン / クリスチャン.
+// https://repository.ninjal.ac.jp/record/2872/files/LR-CCG-10-05-02.pdf
+Object.assign(reverse,{'チァ':'cha','ヂ':'ji','ヅ':'zu','ヲ':'o','ァ':'a','ィ':'i','ゥ':'u','ェ':'e','ォ':'o','ャ':'ya','ュ':'yu','ョ':'yo','ヴ':'vu','ー':'long','・':'·','ッ':'pause'});
 export function breakdown(kana){
  const tokens=[];
  for(let i=0;i<kana.length;i++){

@@ -1,0 +1,810 @@
+KANA NAME - TUTTLE SPELLING DECISIONS
+Date: 2026-12-05
+
+User decision: use Tuttle where UT Austin and Tuttle disagree.
+Compared: 373 shared Latin names. Disagreements: 156 names.
+Added: 17 new names. Updated preferences: 139 existing names.
+STATUS: COMPLETED - all 156 Tuttle preferences are applied.
+Dictionary at this decision: 4,826 records. Current dictionary: 4,954 records.
+Source citations link to the Tuttle PDF page.
+The overall source review is CLOSED; all remaining pending candidates were dropped.
+See ut-austin-name-review-2026-12-05.txt for the final summary.
+Other independently documented dictionary alternatives remain available.
+All source comparisons are sets of alternatives; an extra variant in either
+source counts as a disagreement. Explicit paired-name readings were aligned
+before comparison. Same-kana names are not automatically aliases.
+
+UT Austin: https://laits.utexas.edu/japanese/joshu/tables/table_katakana_names.php
+Tuttle: https://tuttlepublishing.com/content/docs/9784805311448/600%20Common%20Names.pdf
+
+NEW NAMES
+Alexandria, Ariana, Carmen, Celeste, Holly, Imani, Janae, Kara, Kayla, Kennedy, Makayla, Molly, Paige, Shania, Tristan, Tucker, Yesenia
+
+COMPLETE DECISION LIST
+
+Abraham [preferred spelling updated]
+  UT: エーブラハム / アブラハム
+  Use Tuttle, in this order: エイブラハム
+  Tuttle p. 3: エイブラハム
+
+Adrian [preferred spelling updated]
+  UT: エードリアン / エイドリアン
+  Use Tuttle, in this order: エイドリアン
+  Tuttle p. 3: エイドリアン
+
+Adriana [preferred spelling updated]
+  UT: アドリアナ
+  Use Tuttle, in this order: エイドリアナ
+  Tuttle p. 1: エイドリアナ
+
+Adrienne [preferred spelling updated]
+  UT: エードリアン / エイドリアン
+  Use Tuttle, in this order: エイドリエン
+  Tuttle p. 1: エイドリエン
+
+Alexander [preferred spelling updated]
+  UT: アレキサンダー
+  Use Tuttle, in this order: アレクサンダー
+  Tuttle p. 3: アレクサンダー
+
+Alexandra [preferred spelling updated]
+  UT: アレクサンドラ / アレキサンドラ
+  Use Tuttle, in this order: アレクサンドラ
+  Tuttle p. 1: アレクサンドラ
+
+Alexandria [added]
+  UT: アレキサンドリア
+  Use Tuttle, in this order: アレクサンドリア
+  Tuttle p. 1: アレクサンドリア
+
+Alyssa [preferred spelling updated]
+  UT: アリサ
+  Use Tuttle, in this order: アリッサ
+  Tuttle p. 1: アリッサ
+
+Andrea [preferred spelling updated]
+  UT: アンドレア
+  Use Tuttle, in this order: アンドリア
+  Tuttle p. 1: アンドリア
+
+Andrew [preferred spelling updated]
+  UT: アンドリュー / アンドゥリュー
+  Use Tuttle, in this order: アンドリュー
+  Tuttle p. 3: アンドリュー
+
+Andy [preferred spelling updated]
+  UT: アンディー
+  Use Tuttle, in this order: アンディ
+  Tuttle p. 3: アンディ
+
+Anna [preferred spelling updated]
+  UT: アンナ
+  Use Tuttle, in this order: アナ
+  Tuttle p. 1: アナ
+
+Ariana [added]
+  UT: アリアナ
+  Use Tuttle, in this order: エリアナ
+  Tuttle p. 1: エリアナ
+
+Ashley [preferred spelling updated]
+  UT: アッシュリー
+  Use Tuttle, in this order: アシュリー
+  Tuttle p. 1: アシュリー
+
+Audrey [preferred spelling updated]
+  UT: アウドリ / オードリー
+  Use Tuttle, in this order: オードリー
+  Tuttle p. 1: オードリー
+
+Avery [preferred spelling updated]
+  UT: アヴェリー / アベリー
+  Use Tuttle, in this order: エイヴァリー / エィヴェリー
+  Tuttle p. 1: エイヴァリー
+  Tuttle p. 3: エィヴェリー
+
+Blake [preferred spelling updated]
+  UT: ブレイク
+  Use Tuttle, in this order: ブレーク
+  Tuttle p. 3: ブレーク
+
+Brady [preferred spelling updated]
+  UT: ブラディー
+  Use Tuttle, in this order: ブレイディ
+  Tuttle p. 3: ブレイディ
+
+Brooke [preferred spelling updated]
+  UT: ブルック / ブルーク
+  Use Tuttle, in this order: ブルック
+  Tuttle p. 1: ブルック
+
+Cade [preferred spelling updated]
+  UT: ケード
+  Use Tuttle, in this order: ケイド
+  Tuttle p. 3: ケイド
+
+Caleb [preferred spelling updated]
+  UT: カレブ
+  Use Tuttle, in this order: ケイレブ
+  Tuttle p. 3: ケイレブ
+
+Cameron [preferred spelling updated]
+  UT: カメロン / キャメロン
+  Use Tuttle, in this order: キャメロン
+  Tuttle p. 1: キャメロン
+  Tuttle p. 3: キャメロン
+
+Carlos [preferred spelling updated]
+  UT: カルロス
+  Use Tuttle, in this order: カーロス
+  Tuttle p. 3: カーロス
+
+Carmen [added]
+  UT: カルメン
+  Use Tuttle, in this order: カーメン
+  Tuttle p. 1: カーメン
+
+Carolyn [preferred spelling updated]
+  UT: カロリン / キャロライン / キャロリン
+  Use Tuttle, in this order: キャロリン
+  Tuttle p. 1: キャロリン
+
+Casey [preferred spelling updated]
+  UT: ケーシー
+  Use Tuttle, in this order: ケイシー
+  Tuttle p. 1: ケイシー
+  Tuttle p. 3: ケイシー
+
+Celeste [added]
+  UT: セレステ
+  Use Tuttle, in this order: セレスト
+  Tuttle p. 1: セレスト
+
+Cesar [preferred spelling updated]
+  UT: セサル
+  Use Tuttle, in this order: シーザー
+  Tuttle p. 3: シーザー
+
+Chad [preferred spelling updated]
+  UT: チャド
+  Use Tuttle, in this order: チャッド
+  Tuttle p. 3: チャッド
+
+Chase [preferred spelling updated]
+  UT: チェース
+  Use Tuttle, in this order: チェイス
+  Tuttle p. 3: チェイス
+
+Christy [preferred spelling updated]
+  UT: クリスティー
+  Use Tuttle, in this order: クリスティ
+  Tuttle p. 1: クリスティ
+
+Christine [preferred spelling updated]
+  UT: クリスティン / クリスティーン
+  Use Tuttle, in this order: クリスティーン
+  Tuttle p. 1: クリスティーン
+
+Cindy [preferred spelling updated]
+  UT: シンディー
+  Use Tuttle, in this order: シンディ
+  Tuttle p. 1: シンディ
+
+Cláudia [preferred spelling updated]
+  UT: クラウディア
+  Use Tuttle, in this order: クローディア
+  Tuttle p. 1: クローディア
+
+Craig [preferred spelling updated]
+  UT: クレッグ
+  Use Tuttle, in this order: クレーグ
+  Tuttle p. 3: クレーグ
+
+Damian [preferred spelling updated]
+  UT: ダミアン
+  Use Tuttle, in this order: デイミアン
+  Tuttle p. 4: デイミアン
+
+Damon [preferred spelling updated]
+  UT: ダモン
+  Use Tuttle, in this order: デイモン
+  Tuttle p. 4: デイモン
+
+Danielle [preferred spelling updated]
+  UT: ダニエル
+  Use Tuttle, in this order: ダニエール
+  Tuttle p. 1: ダニエール
+
+David [preferred spelling updated]
+  UT: デービット / ダビデ
+  Use Tuttle, in this order: デビッド / デイヴィッド
+  Tuttle p. 4: デビッド、デイヴィッド
+
+Dennis [preferred spelling updated]
+  UT: デニズ
+  Use Tuttle, in this order: デニス
+  Tuttle p. 4: デニス
+
+Derek [preferred spelling updated]
+  UT: ディレク / デリック / デリク / デレック / デレク
+  Use Tuttle, in this order: デレク
+  Tuttle p. 4: デレク
+
+Desiree [preferred spelling updated]
+  UT: デジレー
+  Use Tuttle, in this order: デザリー
+  Tuttle p. 1: デザリー
+
+Dominic [preferred spelling updated]
+  UT: ドミニック
+  Use Tuttle, in this order: ドミニク
+  Tuttle p. 4: ドミニク
+
+Dominique [preferred spelling updated]
+  UT: ドミニーク
+  Use Tuttle, in this order: ドミニク
+  Tuttle p. 1: ドミニク
+
+Drake [preferred spelling updated]
+  UT: ドゥレイク
+  Use Tuttle, in this order: ドレーク
+  Tuttle p. 4: ドレーク
+
+Drew [preferred spelling updated]
+  UT: ドゥルー
+  Use Tuttle, in this order: ドルー
+  Tuttle p. 4: ドルー
+
+Eddie [preferred spelling updated]
+  UT: エディー
+  Use Tuttle, in this order: エディ
+  Tuttle p. 4: エディ
+
+Elias [preferred spelling updated]
+  UT: エリアス
+  Use Tuttle, in this order: イライアス
+  Tuttle p. 4: イライアス
+
+Emmanuel [preferred spelling updated]
+  UT: エマヌエル
+  Use Tuttle, in this order: イマニュエル
+  Tuttle p. 4: イマニュエル
+
+Erin [preferred spelling updated]
+  UT: エリン / エリーン
+  Use Tuttle, in this order: エリン
+  Tuttle p. 1: エリン
+
+Esther [preferred spelling updated]
+  UT: エッサー
+  Use Tuttle, in this order: エスター
+  Tuttle p. 1: エスター
+
+Eva [preferred spelling updated]
+  UT: エバ / エヴァ
+  Use Tuttle, in this order: エヴァ
+  Tuttle p. 1: エヴァ
+
+Evan [preferred spelling updated]
+  UT: エバン / エヴァン
+  Use Tuttle, in this order: エバン
+  Tuttle p. 4: エバン
+
+Fabian [preferred spelling updated]
+  UT: ファビアン / ファービアーン / フェビアン
+  Use Tuttle, in this order: ファビアン
+  Tuttle p. 4: ファビアン
+
+Fernando [preferred spelling updated]
+  UT: フェルナンド / ファーナンド
+  Use Tuttle, in this order: フェルナンド
+  Tuttle p. 4: フェルナンド
+
+Francesca [preferred spelling updated]
+  UT: フランチェスカ
+  Use Tuttle, in this order: フランシスカ
+  Tuttle p. 1: フランシスカ
+
+Gabriel [preferred spelling updated]
+  UT: ゲーブリエル / ガブリエル
+  Use Tuttle, in this order: ガブリエル
+  Tuttle p. 4: ガブリエル
+
+Gabrielle [preferred spelling updated]
+  UT: ガブリエール
+  Use Tuttle, in this order: ガブリエル
+  Tuttle p. 1: ガブリエル
+
+Gary [preferred spelling updated]
+  UT: ゲリー
+  Use Tuttle, in this order: ゲーリー
+  Tuttle p. 4: ゲーリー
+
+Gavin [preferred spelling updated]
+  UT: ガビン / ギャビン
+  Use Tuttle, in this order: ギャビン
+  Tuttle p. 4: ギャビン
+
+Grace [preferred spelling updated]
+  UT: グレイス
+  Use Tuttle, in this order: グレース
+  Tuttle p. 1: グレース
+
+Haley [preferred spelling updated]
+  UT: ヘーリー / ヘイリー
+  Use Tuttle, in this order: ヘイリー
+  Tuttle p. 1: ヘイリー
+
+Hannah [preferred spelling updated]
+  UT: ハンナ
+  Use Tuttle, in this order: ハナ
+  Tuttle p. 1: ハナ
+
+Hayden [preferred spelling updated]
+  UT: ハイデン / ヘードン / ヘイドン / ヘイデン
+  Use Tuttle, in this order: ヘイデン
+  Tuttle p. 4: ヘイデン
+
+Holly [added]
+  UT: ホーリー
+  Use Tuttle, in this order: ホリー
+  Tuttle p. 2: ホリー
+
+Ian [preferred spelling updated]
+  UT: イーアン / イアン
+  Use Tuttle, in this order: イアン
+  Tuttle p. 4: イアン
+
+Imani [added]
+  UT: イマーニ
+  Use Tuttle, in this order: イマニ
+  Tuttle p. 2: イマニ
+
+Israel [preferred spelling updated]
+  UT: イスラエル / イズラエル
+  Use Tuttle, in this order: イスラエル
+  Tuttle p. 4: イスラエル
+
+Isaac [preferred spelling updated]
+  UT: アイセック / イサク
+  Use Tuttle, in this order: アイザック
+  Tuttle p. 4: アイザック
+
+Ivan [preferred spelling updated]
+  UT: イバン
+  Use Tuttle, in this order: アイヴァン
+  Tuttle p. 4: アイヴァン
+
+Jacob [preferred spelling updated]
+  UT: ジェイコブ / ヤコブ
+  Use Tuttle, in this order: ジェイコブ
+  Tuttle p. 4: ジェイコブ
+
+Jake [preferred spelling updated]
+  UT: ジェーク
+  Use Tuttle, in this order: ジェイク
+  Tuttle p. 4: ジェイク
+
+James [preferred spelling updated]
+  UT: ジェームズ
+  Use Tuttle, in this order: ジェイムス
+  Tuttle p. 4: ジェイムス
+
+Janae [added]
+  UT: ジャネー
+  Use Tuttle, in this order: ジェネイ
+  Tuttle p. 2: ジェネイ
+
+Jared [preferred spelling updated]
+  UT: ジャレッド
+  Use Tuttle, in this order: ジェレッド
+  Tuttle p. 4: ジェレッド
+
+Jason [preferred spelling updated]
+  UT: ジェーソン
+  Use Tuttle, in this order: ジェイソン
+  Tuttle p. 4: ジェイソン
+
+Jay [preferred spelling updated]
+  UT: ジェイ / ジェー
+  Use Tuttle, in this order: ジェイ
+  Tuttle p. 4: ジェイ
+
+Jesse [preferred spelling updated]
+  UT: ジェッシー
+  Use Tuttle, in this order: ジェシー
+  Tuttle p. 4: ジェシー
+
+Jessie [preferred spelling updated]
+  UT: ジェッシー
+  Use Tuttle, in this order: ジェシー
+  Tuttle p. 2: ジェシー
+
+Jesús [preferred spelling updated]
+  UT: ヘスス
+  Use Tuttle, in this order: ヘスース
+  Tuttle p. 4: ヘスース
+
+Joanna [preferred spelling updated]
+  UT: ジョアンナ
+  Use Tuttle, in this order: ジョアナ
+  Tuttle p. 2: ジョアナ
+
+Jordan [preferred spelling updated]
+  UT: ジョーダン
+  Use Tuttle, in this order: ジョーダン / ジョルダン
+  Tuttle p. 2: ジョーダン
+  Tuttle p. 4: ジョルダン
+
+Joseph [preferred spelling updated]
+  UT: ジョセフ / ヨセフ
+  Use Tuttle, in this order: ジョセフ
+  Tuttle p. 4: ジョセフ
+
+Josue [preferred spelling updated]
+  UT: ホスエ
+  Use Tuttle, in this order: ジョズエ
+  Tuttle p. 4: ジョズエ
+
+Juan [preferred spelling updated]
+  UT: ウアン / ユアン / ジュアン
+  Use Tuttle, in this order: ワン
+  Tuttle p. 4: ワン
+
+Julian [preferred spelling updated]
+  UT: フリアン
+  Use Tuttle, in this order: ジュリアン
+  Tuttle p. 4: ジュリアン
+
+Julie [preferred spelling updated]
+  UT: ジユリー
+  Use Tuttle, in this order: ジュリー
+  Tuttle p. 2: ジュリー
+
+Kara [added]
+  UT: カラ / カーラ
+  Use Tuttle, in this order: キャラ
+  Tuttle p. 2: キャラ
+
+Karen [preferred spelling updated]
+  UT: キャレン / カレン
+  Use Tuttle, in this order: カレン
+  Tuttle p. 2: カレン
+
+Kate [preferred spelling updated]
+  UT: ケート
+  Use Tuttle, in this order: ケイト
+  Tuttle p. 2: ケイト
+
+Katie [preferred spelling updated]
+  UT: ケーティー
+  Use Tuttle, in this order: ケイティ
+  Tuttle p. 2: ケイティ
+
+Kathleen [preferred spelling updated]
+  UT: キャサリン
+  Use Tuttle, in this order: キャスリーン
+  Tuttle p. 2: キャスリーン
+
+Katrina [preferred spelling updated]
+  UT: カトリナ
+  Use Tuttle, in this order: カトリーナ
+  Tuttle p. 2: カトリーナ
+
+Kayla [added]
+  UT: ケーラ
+  Use Tuttle, in this order: ケイラ
+  Tuttle p. 2: ケイラ
+
+Kennedy [added]
+  UT: ケネディー
+  Use Tuttle, in this order: ケネディ
+  Tuttle p. 2: ケネディ
+
+Kevin [preferred spelling updated]
+  UT: ケビン / ケヴィン
+  Use Tuttle, in this order: ケビン
+  Tuttle p. 4: ケビン
+
+Kirsten [preferred spelling updated]
+  UT: カーステン / カースティン
+  Use Tuttle, in this order: カーステン
+  Tuttle p. 2: カーステン
+
+Kristen [preferred spelling updated]
+  UT: クリステン / クリスティン
+  Use Tuttle, in this order: クリステン
+  Tuttle p. 2: クリステン
+
+Levi [preferred spelling updated]
+  UT: レヴィ
+  Use Tuttle, in this order: リーバイ
+  Tuttle p. 4: リーバイ
+
+Liam [preferred spelling updated]
+  UT: リアン / リアム
+  Use Tuttle, in this order: リアム
+  Tuttle p. 4: リアム
+
+Lucas [preferred spelling updated]
+  UT: ルーカスン
+  Use Tuttle, in this order: ルーカス
+  Tuttle p. 4: ルーカス
+
+Luke [preferred spelling updated]
+  UT: ルーク / ルカ
+  Use Tuttle, in this order: ルーク
+  Tuttle p. 4: ルーク
+
+Madeline [preferred spelling updated]
+  UT: マドライン
+  Use Tuttle, in this order: マデライン
+  Tuttle p. 2: マデライン
+
+Makayla [added]
+  UT: マカイヤ / マカイラ
+  Use Tuttle, in this order: マケイラ
+  Tuttle p. 2: マケイラ
+
+Manuel [preferred spelling updated]
+  UT: マニュエル
+  Use Tuttle, in this order: マヌエル
+  Tuttle p. 4: マヌエル
+
+Marco [preferred spelling updated]
+  UT: マルコ / マーコ
+  Use Tuttle, in this order: マルコ
+  Tuttle p. 5: マルコ
+
+Matthew [preferred spelling updated]
+  UT: マシュー / マタイ
+  Use Tuttle, in this order: マシュー
+  Tuttle p. 5: マシュー
+
+Mary [preferred spelling updated]
+  UT: メアリー
+  Use Tuttle, in this order: メリー / メアリー
+  Tuttle p. 2: メリー、メアリー
+
+Maxwell [preferred spelling updated]
+  UT: マックスウェル
+  Use Tuttle, in this order: マクスウェル
+  Tuttle p. 5: マクスウェル
+
+Maya [preferred spelling updated]
+  UT: マヤ
+  Use Tuttle, in this order: マイヤ
+  Tuttle p. 2: マイヤ
+
+Megan [preferred spelling updated]
+  UT: メーガン / ミーガン
+  Use Tuttle, in this order: メーガン
+  Tuttle p. 2: メーガン
+
+Melissa [preferred spelling updated]
+  UT: メリサ
+  Use Tuttle, in this order: メリッサ
+  Tuttle p. 2: メリッサ
+
+Mercedes [preferred spelling updated]
+  UT: メルセデス / メーセデス
+  Use Tuttle, in this order: メルセデス
+  Tuttle p. 2: メルセデス
+
+Michelle [preferred spelling updated]
+  UT: ミッシェル
+  Use Tuttle, in this order: ミシェル
+  Tuttle p. 2: ミシェル
+
+Mohammad [preferred spelling updated]
+  UT: モハマド / マハマッド
+  Use Tuttle, in this order: モハメッド
+  Tuttle p. 5: モハメッド
+
+Molly [added]
+  UT: モーリー
+  Use Tuttle, in this order: モリー
+  Tuttle p. 2: モリー
+
+Nathan [preferred spelling updated]
+  UT: ネイサン
+  Use Tuttle, in this order: ネーサン
+  Tuttle p. 5: ネーサン
+
+Nicole [preferred spelling updated]
+  UT: 二コール
+  Use Tuttle, in this order: ニコール
+  Tuttle p. 2: ニコール
+
+Owen [preferred spelling updated]
+  UT: オーウェン
+  Use Tuttle, in this order: オーエン
+  Tuttle p. 5: オーエン
+
+Paige [added]
+  UT: ページ
+  Use Tuttle, in this order: ペイジ
+  Tuttle p. 2: ペイジ
+
+Rachel [preferred spelling updated]
+  UT: レイチェル
+  Use Tuttle, in this order: レーチェル
+  Tuttle p. 2: レーチェル
+
+Randy [preferred spelling updated]
+  UT: ランディー
+  Use Tuttle, in this order: ランディ
+  Tuttle p. 5: ランディ
+
+Raquel [preferred spelling updated]
+  UT: ラクエル / ラケル
+  Use Tuttle, in this order: ラケル
+  Tuttle p. 2: ラケル
+
+Rebecca [preferred spelling updated]
+  UT: リベカ / レベッカ
+  Use Tuttle, in this order: レベッカ
+  Tuttle p. 2: レベッカ
+
+Riley [preferred spelling updated]
+  UT: ライリ / ライリー
+  Use Tuttle, in this order: ライリー
+  Tuttle p. 2: ライリー
+  Tuttle p. 5: ライリー
+
+Roberto [preferred spelling updated]
+  UT: ロべルト / ロベート
+  Use Tuttle, in this order: ロベルト
+  Tuttle p. 5: ロベルト
+
+Sarah [preferred spelling updated]
+  UT: サラ
+  Use Tuttle, in this order: サラ / セーラ
+  Tuttle p. 2: サラ、セーラ
+
+Sean [preferred spelling updated]
+  UT: シェーン / シェイン / ショーン
+  Use Tuttle, in this order: ショーン
+  Tuttle p. 5: ショーン
+
+Serena [preferred spelling updated]
+  UT: セリナ
+  Use Tuttle, in this order: セリーナ
+  Tuttle p. 3: セリーナ
+
+Sergio [preferred spelling updated]
+  UT: サージオ
+  Use Tuttle, in this order: セルジオ
+  Tuttle p. 5: セルジオ
+
+Shane [preferred spelling updated]
+  UT: シェエン / シェーン
+  Use Tuttle, in this order: シェーン
+  Tuttle p. 5: シェーン
+
+Shania [added]
+  UT: シャナイア
+  Use Tuttle, in this order: シャニア
+  Tuttle p. 3: シャニア
+
+Stacy [preferred spelling updated]
+  UT: ステーシー
+  Use Tuttle, in this order: ステイシー
+  Tuttle p. 3: ステイシー
+
+Steven [preferred spelling updated]
+  UT: スティーブン
+  Use Tuttle, in this order: スティーヴン
+  Tuttle p. 5: スティーヴン
+
+Taylor [preferred spelling updated]
+  UT: タイラー
+  Use Tuttle, in this order: テイラー
+  Tuttle p. 3: テイラー
+  Tuttle p. 5: テイラー
+
+Terrell [preferred spelling updated]
+  UT: テレル / テレール
+  Use Tuttle, in this order: テレル
+  Tuttle p. 5: テレル
+
+Thomas [preferred spelling updated]
+  UT: トーマス
+  Use Tuttle, in this order: トマス
+  Tuttle p. 5: トマス
+
+Timothy [preferred spelling updated]
+  UT: ティムシー / ティモシー
+  Use Tuttle, in this order: ティモシー
+  Tuttle p. 5: ティモシー
+
+Tori [preferred spelling updated]
+  UT: トーリ / トーリー
+  Use Tuttle, in this order: トーリ
+  Tuttle p. 3: トーリ
+
+Trent [preferred spelling updated]
+  UT: トレント / トゥレント
+  Use Tuttle, in this order: トレント
+  Tuttle p. 5: トレント
+
+Trevor [preferred spelling updated]
+  UT: トレバー
+  Use Tuttle, in this order: トレヴァー
+  Tuttle p. 5: トレヴァー
+
+Trey [preferred spelling updated]
+  UT: トゥレイ / トレイ
+  Use Tuttle, in this order: トレイ
+  Tuttle p. 5: トレイ
+
+Tristan [added]
+  UT: テゥリスタン
+  Use Tuttle, in this order: トリスタン
+  Tuttle p. 5: トリスタン
+
+Tucker [added]
+  UT: タッカー
+  Use Tuttle, in this order: タカー
+  Tuttle p. 5: タカー
+
+Valerie [preferred spelling updated]
+  UT: バレリー
+  Use Tuttle, in this order: ヴァレリー
+  Tuttle p. 3: ヴァレリー
+
+Vanessa [preferred spelling updated]
+  UT: ヴァネッサ / バネッサ
+  Use Tuttle, in this order: ヴァネッサ
+  Tuttle p. 3: ヴァネッサ
+
+Verónica [preferred spelling updated]
+  UT: ベロニカ
+  Use Tuttle, in this order: ヴェロニカ
+  Tuttle p. 3: ヴェロニカ
+
+Víctor [preferred spelling updated]
+  UT: ビクター
+  Use Tuttle, in this order: ヴィクター
+  Tuttle p. 5: ヴィクター
+
+Victoria [preferred spelling updated]
+  UT: ビクトリア / ヴィクトリア
+  Use Tuttle, in this order: ビクトリア
+  Tuttle p. 3: ビクトリア
+
+Vincent [preferred spelling updated]
+  UT: ビンセント / ヴィンセント
+  Use Tuttle, in this order: ヴィンセント
+  Tuttle p. 5: ヴィンセント
+
+Wesley [preferred spelling updated]
+  UT: ウェスリー / ウエスリー
+  Use Tuttle, in this order: ウェスリー
+  Tuttle p. 5: ウェスリー
+
+Whitney [preferred spelling updated]
+  UT: ウィットニー / ホイットニー
+  Use Tuttle, in this order: ホイットニー
+  Tuttle p. 3: ホイットニー
+
+Yesenia [added]
+  UT: イエセニア / イエセニャ
+  Use Tuttle, in this order: ヤセニア
+  Tuttle p. 3: ヤセニア
+
+Zachary [preferred spelling updated]
+  UT: ザッカリー
+  Use Tuttle, in this order: ザカリー
+  Tuttle p. 5: ザカリー
+
+Zane [preferred spelling updated]
+  UT: ザーン / ゼーン
+  Use Tuttle, in this order: ゼイン
+  Tuttle p. 5: ゼイン
+
+Zoe [preferred spelling updated]
+  UT: ゾイ
+  Use Tuttle, in this order: ゾーイ
+  Tuttle p. 3: ゾーイ
+

@@ -47,6 +47,8 @@ for name,aliases in json.loads((base/'aliases.json').read_text()).items():
 # Select an attested familiar form for the initial preview; all alternatives remain available.
 for name,kana in [('Maria','マリア'),('Lucas','ルーカス'),('Gabriel','ゲイブリエル')]:
  if norm(name) in rows:rows[norm(name)]['variants'].sort(key=lambda v:v['kana']!=kana)
+# User-selected Tuttle spellings take priority over the initial preview choices.
+for row in rows.values():row['variants'].sort(key=lambda v:v['source']!='tuttle')
 # Include a source spelling in every record rather than fabricating language-specific readings.
 data=sorted(rows.values(),key=lambda r:norm(r['name']))
 (out/'names.json').write_text(json.dumps(data,ensure_ascii=False,separators=(',',':')))
