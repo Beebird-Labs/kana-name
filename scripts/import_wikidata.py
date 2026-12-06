@@ -215,7 +215,9 @@ def merge_dist(names_path, additions_path, policy_path, supplement_path=None):
             index[key] = row
         if any(v['kana'] == add['kana'] for v in row['variants']):
             continue
-        row['variants'].append({k: v for k, v in add.items() if k != 'spellings'})
+        if add.get('origins'):
+            row['origins'] = sorted(set(row.get('origins', [])) | set(add['origins']))
+        row['variants'].append({k: v for k, v in add.items() if k not in ('spellings', 'origins')})
         added += 1
     names.sort(key=lambda r: norm(r['name']))
     names_path.write_text(json.dumps(names, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
@@ -250,7 +252,11 @@ def write_supplement(audit):
             'label': f'Wikidata · {qid}',
             'items': [],
             'spellings': [],
+            'origins': [],
         })
+        for origin in row.get('originLanguages', []):
+            if origin.get('label') and origin['label'] not in add['origins']:
+                add['origins'].append(origin['label'])
         if row['item'] not in add['items']:
             add['items'].append(row['item'])
         if row['name'] not in add['spellings']:

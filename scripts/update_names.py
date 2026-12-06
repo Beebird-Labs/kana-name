@@ -34,8 +34,9 @@ for add in (json.loads(wikidata_path.read_text()) if wikidata_path.exists() else
  if norm(add['name']) not in approved or norm(add['name']) in excluded:
   raise ValueError('Wikidata spelling is not an approved name: '+add['name'])
  row=rows.setdefault(norm(add['name']),{'name':add['name'],'languages':[],'variants':[]})
+ if add.get('origins'):row['origins']=sorted(set(row.get('origins',[]))|set(add['origins']))
  if not any(v['kana']==add['kana'] for v in row['variants']):
-  row['variants'].append({k:v for k,v in add.items() if k!='spellings'})
+  row['variants'].append({k:v for k,v in add.items() if k not in ('spellings','origins')})
 # Language filters come from the reviewed locale lists for every record.
 for row in rows.values():
  row['languages']=list(dict.fromkeys(row['languages']+[l for l in langs if norm(row['name']) in langs[l]]))

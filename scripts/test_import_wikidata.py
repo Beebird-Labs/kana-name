@@ -52,10 +52,10 @@ with tempfile.TemporaryDirectory(prefix='kana-wikidata-') as directory:
     audit, _ = run(export([
         binding('Q10', 'Unreviewed', 'アンリビュー'),                       # pending review
         binding('Q11', 'Yoshiko', 'ヨシコ', origin='Q2'),                  # excluded Japanese-only
-        binding('Q12', 'Naomi', 'ナオミ', origin='Q3'),                    # approved, shared-use
+        binding('Q12', 'Mori', 'ナオミ', origin='Q3'),                    # approved, shared-use
         binding('Q13', 'Smith', 'スミス', name_type='surname', origin='Q4'),  # surname, approved
         binding('Q13', 'Smith', 'スミス', name_type='surname', origin='Q4'),  # exact duplicate
-        binding('Q12', 'Naomi', 'ナオミ', origin='Q5'),                    # same item, second origin
+        binding('Q12', 'Mori', 'ナオミ', origin='Q5'),                    # same item, second origin
         binding('Q16', 'Unsure', 'アンシュア', origin='Q5287'),            # Japan origin excluded
         binding('Q17', 'Place', 'プレース', name_type='place'),            # wrong name type
         binding('Q18', '3Lower', 'ローワー'),                              # not a Roman name
@@ -63,7 +63,7 @@ with tempfile.TemporaryDirectory(prefix='kana-wikidata-') as directory:
         binding('Q20', 'Badkana', 'Badkana'),                              # non-katakana reading
         binding('Q21', 'Ko', 'コ', origin='Q6'),                           # excluded; collides with Kō
         binding('Q22', 'Kō', 'コー', origin='Q6'),                         # accent match must not restore Ko
-        binding('Q40', 'Náomi', 'ナオミ', origin='Q8'),                    # accent under approved Naomi
+        binding('Q40', 'Móri', 'ナオミ', origin='Q8'),                    # accent under approved Mori
     ]))
     rows = {(r['name'], r['item']): r for r in audit['rows']}
     summary = audit['summary']
@@ -74,14 +74,14 @@ with tempfile.TemporaryDirectory(prefix='kana-wikidata-') as directory:
     assert rows[('Yoshiko', 'https://www.wikidata.org/entity/Q11')]['status'] == 'conflict-excluded'
     assert 'Kana' not in {r['name'] for r in audit['rows']}
     assert rows[('Unreviewed', 'https://www.wikidata.org/entity/Q10')]['status'] == 'pending-review'
-    assert rows[('Naomi', 'https://www.wikidata.org/entity/Q12')]['status'] == 'approved-existing'
+    assert rows[('Mori', 'https://www.wikidata.org/entity/Q12')]['status'] == 'approved-existing'
     smith = [r for r in audit['rows'] if r['name'] == 'Smith']
     assert len(smith) == 1 and smith[0]['status'] == 'approved-existing'
-    naomi = rows[('Naomi', 'https://www.wikidata.org/entity/Q12')]
+    naomi = rows[('Mori', 'https://www.wikidata.org/entity/Q12')]
     # Accent differences under an approved name are alternate spellings of it.
-    accented = rows[('Náomi', 'https://www.wikidata.org/entity/Q40')]
-    assert accented['status'] == 'spelling-variant' and accented['canonicalName'] == 'Naomi'
-    assert summary['collisions']['naomi'] == ['Naomi', 'Náomi']
+    accented = rows[('Móri', 'https://www.wikidata.org/entity/Q40')]
+    assert accented['status'] == 'spelling-variant' and accented['canonicalName'] == 'Mori'
+    assert summary['collisions']['mori'] == ['Mori', 'Móri']
     # Exclusions win over accent matches: Ko and Kō are both held out.
     assert summary['collisions']['ko'] == ['Ko', 'Kō']
     assert rows[('Ko', 'https://www.wikidata.org/entity/Q21')]['status'] == 'conflict-excluded'
@@ -104,16 +104,16 @@ with tempfile.TemporaryDirectory(prefix='kana-wikidata-merge-') as directory:
     root = Path(directory)
     names_file = root / 'names.json'
     names_file.write_text(json.dumps([{
-        'name': 'Naomi', 'languages': ['en'], 'variants': [{'kana': 'ナオミ', 'source': 'tuttle'}],
+        'name': 'Mori', 'languages': ['en'], 'variants': [{'kana': 'ナオミ', 'source': 'tuttle'}],
     }]), encoding='utf-8')
     additions = root / 'additions.json'
 
-    additions.write_text(json.dumps([{'name': 'Naomi', 'kana': 'ナオミ', 'source': 'wikidata', 'id': 'Q12',
-                                      'url': 'https://www.wikidata.org/entity/Q12', 'spellings': ['Naomi']}]),
+    additions.write_text(json.dumps([{'name': 'Mori', 'kana': 'ナオミ', 'source': 'wikidata', 'id': 'Q12',
+                                      'url': 'https://www.wikidata.org/entity/Q12', 'spellings': ['Mori']}]),
                          encoding='utf-8')
     assert importer.merge_dist(names_file, additions, policy_path) == 0  # already present, no duplicate
-    additions.write_text(json.dumps([{'name': 'Naomi', 'kana': 'ナオミー', 'source': 'wikidata', 'id': 'Q13',
-                                      'url': 'https://www.wikidata.org/entity/Q13', 'spellings': ['Naomi']}]),
+    additions.write_text(json.dumps([{'name': 'Mori', 'kana': 'ナオミー', 'source': 'wikidata', 'id': 'Q13',
+                                      'url': 'https://www.wikidata.org/entity/Q13', 'spellings': ['Mori']}]),
                          encoding='utf-8')
     assert importer.merge_dist(names_file, additions, policy_path) == 1
     merged = json.loads(names_file.read_text(encoding='utf-8'))[0]['variants']
