@@ -10,6 +10,8 @@ Object.assign(map,{wo:'ヲ',who:'ウォ',si:'シ',ci:'シ',sya:'シャ',syu:'シ
 // The foreign-sound keys di/du deliberately take precedence over historical ヂ/ヅ.
 const keys=Object.keys(map).sort((a,b)=>b.length-a.length);
 export const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();
+// A full name can have several parts, such as given, middle, and family names. Spaces and hyphens separate them.
+export const nameParts=input=>input.trim().split(/[\s-]+/).filter(Boolean);
 export function filterKana(input){
  const query=input.normalize('NFKC').toLowerCase().trim();
  const rows=[...Object.values(charts).flat().filter(Boolean),...specials];
