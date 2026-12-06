@@ -48,7 +48,11 @@ English, Spanish, and Brazilian Portuguese subsets use Faker's locale name lists
 
 The user-supplied South African name **Renaut → レノー** is retained in the supplement with **Renaud** and **Renault** as aliases. These entries are marked as user-supplied, and labels preserve the spelling entered.
 
+Japanese With Anime is an additional cited source for given names and surnames. The initial 610-entry review added 176 names and 372 spelling variants, including alternatives for existing names. Tuttle remains preferred, and existing first-choice spellings are preserved. The decisions and deferred entries are recorded in `reviews/japanese-with-anime-review-2026-12-05.json`. Only factual name/katakana pairs are included. New names without established filter-language evidence appear under All names.
+
 ## Updating data
+
+The library includes given names and surnames, excludes Japanese-only names and retains shared-origin names such as Naomi, Ken, Mari, and Yuri. `scripts/inputs/name-policy.json` records approved names, protected shared-origin names, and Japanese-only exclusions. Review origin evidence before approving a new name, including a supplement entry; katakana and locale tags are not origin evidence. Unknown dictionary names are withheld in ignored `scripts/.cache/pending-name-review.json`, rather than automatically added. These withheld entries are not scheduled work. Existing approved spellings can still be refreshed. Use `--source /path/to/JMnedict.xml.gz` for an offline refresh from a saved snapshot.
 
 Before each monthly release, run `python3 scripts/update_names.py` to download the latest JMnedict snapshot and regenerate `dist/names.json` and `dist/meta.json`. Refresh the three Faker input lists from the links above if language coverage needs updating. Review changes, run `npm test`, check the three modes in the browser, and run `npm run build` to regenerate the standalone HTML file. The script caches the downloaded XML under ignored `scripts/.cache/`; credentials are never required. No recurring automation is configured.
 
