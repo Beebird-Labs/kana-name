@@ -1,10 +1,10 @@
 {
-  "records": 13338,
+  "records": 16174,
   "languageCounts": {
-    "en": 2012,
-    "es": 171,
-    "pt_BR": 183
+    "en": 1773,
+    "es": 184,
+    "pt_BR": 182
   },
   "dictionaryDate": "2026-12-05",
-  "dataLicense": "CC BY-SA 4.0"
+  "dataLicense": "Wikidata data is CC0 1.0; other supplementary sources are cited per spelling"
 }

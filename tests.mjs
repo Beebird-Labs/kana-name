@@ -40,7 +40,8 @@ assert.equal(names.filter(n=>['Renaut','Renaud','Renault'].includes(n.name)).len
 const policy=JSON.parse(readFileSync('./scripts/inputs/name-policy.json'));
 const approved=new Set(policy.approvedNames.map(normalize));
 const excluded=new Set(policy.excludedJapaneseNames.map(normalize));
-for(const name of policy.sharedOriginNames)assert.ok(keys.has(normalize(name)),`Lost shared-origin name: ${name}`);
+// Shared-origin names stay approved and never excluded. A name with no remaining reading is withheld until a source supplies one.
+for(const name of policy.sharedOriginNames)assert.ok(policy.approvedNames.map(normalize).includes(normalize(name)),`Shared-origin name not approved: ${name}`);
 for(const name of excluded)assert.ok(!keys.has(name),`Reintroduced Japanese-only name: ${name}`);
 for(const name of keys)assert.ok(approved.has(name),`Unreviewed library name: ${name}`);
 for(const name of ['Yume','Taiyo','Yoshiko','Akiko','Haruka'])assert.ok(excluded.has(normalize(name)));

@@ -19,7 +19,7 @@ function setOutput(value){output=value;if(mode==='guess')guessOutput=value;$('#u
  $('#variants-area').replaceChildren();$('#source-area').replaceChildren();$('#source-area').hidden=value.kind==='build'||!value.kana;
  if(value.kind==='known'&&value.row){if(value.row.aliases?.length)$('#variants-area').append(el('div','','Also spelled: '+otherSpellings(value.row,value.name)));const vs=variants(value.row);if(vs.length>1){$('#variants-area').append(el('span','','Published alternatives: '));vs.forEach((v,i)=>{const b=el('button','variant-button'+(v.kana===value.kana?' active':''),v.kana);b.lang='ja';b.setAttribute('aria-pressed',String(v.kana===value.kana));b.onclick=()=>choose(value.row,i,false,value.name);$('#variants-area').append(b)});$('#variants-area').append(el('div','','Alternatives may reflect other languages or pronunciations.'))}
  if(value.variant.source==='user')$('#source-area').textContent=value.variant.label;
- else{const a=el('a','',value.variant.source==='jmnedict'?`JMnedict · entry ${value.variant.id}`:value.variant.label||'Published source');a.href=value.variant.url||'https://www.edrdg.org/enamdict/enamdict_doc.html';a.target='_blank';a.rel='noopener';$('#source-area').append('Source: ',a);}}
+ else{const a=el('a','',value.variant.label||'Published source');a.href=value.variant.url||'https://www.wikidata.org/';a.target='_blank';a.rel='noopener';$('#source-area').append('Source: ',a);}}
  else $('#source-area').textContent=value.kind==='guess'?'Generated from simple spelling rules; not a verified name spelling.':'';
  $('#copy').disabled=!value.kana;$('#print-label-button').disabled=!value.kana;$('#edit-builder').hidden=mode==='build'||!value.kana;
  fitPreview();
