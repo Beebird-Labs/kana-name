@@ -86,7 +86,7 @@ Direct retrieval attempts timed out. The user chose to retrieve the export thems
 
 ## Publication status
 
-Changes remain local and uncommitted/unpushed. The generated standalone `Kana Name.html` and GitHub Pages `docs/` already include the completed changes above.
+Changes remain local and uncommitted/unpushed. The generated standalone `index.html` and GitHub Pages `docs/` already include the completed changes above.
 
 The app is published from `Beebird-Labs/kana-name`, with GitHub Pages serving `docs/` from `main`. GitHub publication is authorized by project instructions; do not publish to ChatGPT Sites. Edit source in `dist/`, then regenerate both delivery formats with `npm run build` before publication.
 

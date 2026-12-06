@@ -22,5 +22,5 @@ let html = read('dist/index.html')
   .replace('<link rel="stylesheet" href="styles.css">', () => `<style>\n${styles}\n</style>\n${fontLicences}`)
   .replace('<script type="module" src="app.js"></script>', '')
   .replace('</body>', () => `<script>\n${script}\n</script>\n</body>`);
-writeFileSync(resolve(root, 'Kana Name.html'), html);
-console.log('Built Kana Name.html — open it directly in your browser.');
+writeFileSync(resolve(root, 'index.html'), html);
+console.log('Built index.html — open it directly in your browser.');
