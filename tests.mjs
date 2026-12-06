@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
 import {fromRomaji,toRomaji,breakdown,guessName,normalize} from './dist/kana.js';
 const examples=[['kurisutofa:','クリストファー'],['e-ma','エマ'],['joan','ジョアン'],['sha-rotto','シャロット'],['anna','アンナ'],["shin'ya",'シンヤ'],['matcha','マッチャ'],['ti','ティ'],['di','ディ'],['dji','ヂ'],['fa fi fe fo','ファフィフェフォ'],['nn','ン'],['kya kyu kyo','キャキュキョ'],['xa xtsu','ァッ'],['wo','ヲ'],['who','ウォ'],['mā','マー']];
 for(const [r,k] of examples)assert.equal(fromRomaji(r).kana,k,r);
@@ -13,7 +14,7 @@ assert.deepEqual(breakdown('チァ'),[{kana:'チァ',romaji:'cha'}]);
 assert.equal(normalize('João'),'joao');assert.equal(normalize('JOSÉ'),'jose');
 assert.ok(guessName('').error);assert.ok(guessName('A<script>').error);assert.equal(guessName('Peña','es').kana,'ペニャ');assert.equal(guessName('Fernanda','pt_BR').kana,'フェルナンダ');assert.notEqual(guessName('Josa','es').kana,guessName('Josa','pt_BR').kana);
 const names=JSON.parse(readFileSync('./dist/names.json'));const meta=JSON.parse(readFileSync('./dist/meta.json'));
-assert.equal(names.length,meta.records);assert.ok(names.length>4000);const keys=new Set();
+assert.equal(names.length,meta.records);assert.ok(names.length>3000);const keys=new Set();
 for(const n of names){assert.ok(!keys.has(normalize(n.name)));keys.add(normalize(n.name));assert.ok(n.variants.length);for(const v of n.variants){assert.match(v.kana,/^[ァ-ヺー・]+$/);assert.ok(v.source);assert.ok(v.id||v.url)}for(const l of n.languages)assert.ok(['en','es','pt_BR'].includes(l))}
 for(const l of ['en','es','pt_BR'])assert.equal(meta.languageCounts[l],names.filter(n=>n.languages.includes(l)).length);
 for(const [name,k] of [['Emma','エマ'],['Christopher','クリストファー'],['José','ホセ'],['João','ジョアン'],['Matheus','マテウス']])assert.ok(names.find(n=>normalize(n.name)===normalize(name))?.variants.some(v=>v.kana===k));
@@ -36,4 +37,17 @@ assert.equal(custom.kana,renaut.variants[0].kana);
 assert.equal(custom.usage,renaut.usage);
 assert.equal(custom.source,'user');
 assert.equal(names.filter(n=>['Renaut','Renaud','Renault'].includes(n.name)).length,1);
+const policy=JSON.parse(readFileSync('./scripts/inputs/name-policy.json'));
+const approved=new Set(policy.approvedNames.map(normalize));
+const excluded=new Set(policy.excludedJapaneseNames.map(normalize));
+for(const name of policy.sharedOriginNames)assert.ok(keys.has(normalize(name)),`Lost shared-origin name: ${name}`);
+for(const name of excluded)assert.ok(!keys.has(name),`Reintroduced Japanese-only name: ${name}`);
+for(const name of keys)assert.ok(approved.has(name),`Unreviewed library name: ${name}`);
+for(const name of ['Yume','Taiyo','Yoshiko','Akiko','Haruka'])assert.ok(excluded.has(normalize(name)));
+for(const [name,kana] of [['Smith','スミス'],['Jones','ジョーンズ'],['Pereira','ペレイラ'],['Mori','モリ']]){
+ assert.ok(names.find(n=>n.name===name)?.variants.some(v=>v.kana===kana&&v.source==='japanese-with-anime'&&v.url.startsWith('https://names.japanesewithanime.com/')));
+}
+for(const row of names)if(row.variants.some(v=>v.source==='tuttle'))assert.equal(row.variants[0].source,'tuttle',row.name);
+execFileSync('python3',['scripts/test_name_policy.py'],{stdio:'inherit'});
+execFileSync('python3',['scripts/test_import_wikidata.py'],{stdio:'inherit'});
 console.log(`Passed romaji, pronunciation rules, and source integrity checks for ${names.length} name records.`);

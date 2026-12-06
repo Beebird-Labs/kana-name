@@ -1,4 +1,5 @@
 import urllib.request
+import argparse
 import gzip,xml.etree.ElementTree as E,json,re,unicodedata,collections
 from pathlib import Path
 script_dir=Path(__file__).resolve().parent
@@ -7,9 +8,22 @@ out=script_dir.parent/'dist'
 # Refresh the source snapshot on every run; no remote service is used by the app.
 cache=script_dir/'.cache'
 cache.mkdir(exist_ok=True)
-response=urllib.request.urlopen('https://www.edrdg.org/pub/Nihongo/JMnedict.xml.gz',timeout=120)
-(cache/'jmnedict.gz').write_bytes(response.read())
+parser=argparse.ArgumentParser(description='Refresh reviewed non-Japanese/shared-origin name spellings.')
+parser.add_argument('--source',type=Path,help='Use an existing JMnedict .xml.gz snapshot without downloading.')
+args=parser.parse_args()
+if args.source:
+ (cache/'jmnedict.gz').write_bytes(args.source.read_bytes())
+else:
+ with urllib.request.urlopen('https://www.edrdg.org/pub/Nihongo/JMnedict.xml.gz',timeout=120) as response:
+  (cache/'jmnedict.gz').write_bytes(response.read())
 def norm(s):return ''.join(c for c in unicodedata.normalize('NFD',s.lower()) if unicodedata.category(c)!='Mn')
+policy=json.loads((base/'name-policy.json').read_text())
+approved={norm(n) for n in policy['approvedNames']}
+excluded={norm(n) for n in policy['excludedJapaneseNames']}
+shared={norm(n) for n in policy['sharedOriginNames']}
+if approved & excluded or not shared <= approved:
+ raise ValueError('Name policy has conflicting exclusions or unapproved shared-origin names')
+pending=set()
 langs={}
 for locale in ['en','es','pt_BR']:
  langs[locale]={norm(x):x for x in re.findall(r"^\s*['\"](.+?)['\"],?\s*$",(base/(locale+'-first.ts')).read_text(),re.M)}
@@ -22,13 +36,20 @@ for e in root.findall('entry'):
  for t in e.findall('trans'):
   types=[x.text for x in t.findall('name_type')]
   isgiven=any('given name' in x for x in types)
+  issurname=any('surname' in x for x in types)
   unclassified='unclassified name' in types
-  if not (isgiven or unclassified):continue
+  if not (isgiven or issurname or unclassified):continue
   for x in t.findall('trans_det'):
    name=x.text
    if not re.fullmatch(r"[A-Za-zÀ-ž][A-Za-zÀ-ž '\-]*",name) or len(name)>40:continue
+   # Katakana and locale-list membership do not establish foreign origin.
+   # Keep reviewed shared-origin names; never auto-admit new dictionary names.
+   if norm(name) in excluded:continue
+   if norm(name) not in approved:
+    pending.add(name)
+    continue
    ls=[l for l in langs if norm(name) in langs[l]]
-   if not isgiven and not ls:continue
+   if not (isgiven or issurname) and not ls:continue
    displays=set([name]+[langs[l][norm(name)] for l in ls])
    for display in displays:
     key=norm(display)
@@ -38,10 +59,24 @@ for e in root.findall('entry'):
      v={'kana':k,'source':'jmnedict','id':e.findtext('ent_seq')}
      if v not in row['variants']:row['variants'].append(v)
 for add in json.loads((base/'supplement.json').read_text()):
+ if norm(add['name']) not in approved or norm(add['name']) in excluded:
+  raise ValueError('Review supplement name origin in name-policy.json first: '+add['name'])
  row=rows.setdefault(norm(add['name']),{'name':add['name'],'languages':[],'variants':[]})
  row['languages']=list(dict.fromkeys(row['languages']+add['languages']))
  if add.get('usage'):row['usage']=add['usage']
- row['variants'].insert(0,{k:v for k,v in add.items() if k not in ['name','languages','usage']})
+ variant={k:v for k,v in add.items() if k not in ['name','languages','usage']}
+ if add['source']=='japanese-with-anime':
+  # Supplementary alternatives never displace established preferred spellings.
+  if not any(v['kana']==variant['kana'] for v in row['variants']):row['variants'].append(variant)
+ else:row['variants'].insert(0,variant)
+# Wikidata spellings attach only to approved, non-excluded names and append after existing sources.
+wikidata_path=base/'wikidata-import.json'
+for add in (json.loads(wikidata_path.read_text()) if wikidata_path.exists() else []):
+ if norm(add['name']) not in approved or norm(add['name']) in excluded:
+  raise ValueError('Wikidata spelling is not an approved name: '+add['name'])
+ row=rows.setdefault(norm(add['name']),{'name':add['name'],'languages':[],'variants':[]})
+ if not any(v['kana']==add['kana'] for v in row['variants']):
+  row['variants'].append({k:v for k,v in add.items() if k!='spellings'})
 # Preserve user-supplied spelling aliases across dictionary refreshes.
 for name,aliases in json.loads((base/'aliases.json').read_text()).items():
  if norm(name) in rows:rows[norm(name)]['aliases']=aliases
@@ -56,3 +91,5 @@ data=sorted(rows.values(),key=lambda r:norm(r['name']))
 meta={'records':len(data),'languageCounts':{l:sum(l in r['languages'] for r in data) for l in langs},'dictionaryDate':re.search(r'JMnedict created: ([^\n]+)',gzip.open(cache/'jmnedict.gz','rt').read()).group(1).replace(' -->','') if 'JMnedict created:' in gzip.open(cache/'jmnedict.gz','rt').read() else 'Downloaded December 5, 2026','dataLicense':'CC BY-SA 4.0'}
 (out/'meta.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2))
 print(meta)
+(cache/'pending-name-review.json').write_text(json.dumps(sorted(pending,key=norm),ensure_ascii=False,indent=2)+'\n')
+print(f'{len(pending)} unreviewed names withheld; see scripts/.cache/pending-name-review.json')
