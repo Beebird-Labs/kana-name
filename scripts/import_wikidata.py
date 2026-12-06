@@ -105,7 +105,8 @@ def main():
     args = parser.parse_args()
 
     if args.merge_dist:
-        added = merge_dist(script_dir.parent / 'dist' / 'names.json', base / 'wikidata-import.json', base / 'name-policy.json')
+        added = merge_dist(script_dir.parent / 'dist' / 'names.json', base / 'wikidata-import.json',
+                           base / 'name-policy.json', base / 'supplement.json')
         print(f'Merged {added} Wikidata spellings into dist/names.json')
         return
     if not args.source:
@@ -178,7 +179,7 @@ def main():
         write_supplement(audit)
 
 
-def merge_dist(names_path, additions_path, policy_path):
+def merge_dist(names_path, additions_path, policy_path, supplement_path=None):
     """Append reviewed Wikidata spellings to an existing names.json, with the same rules as update_names.py."""
     policy = json.loads(policy_path.read_text(encoding='utf-8'))
     approved = {norm(n) for n in policy['approvedNames']}
@@ -186,30 +187,59 @@ def merge_dist(names_path, additions_path, policy_path):
     names = json.loads(names_path.read_text(encoding='utf-8'))
     index = {norm(row['name']): row for row in names}
     added = 0
+    # User-supplied spellings sort ahead of other sources, as in update_names.py.
+    for add in (json.loads(supplement_path.read_text(encoding='utf-8')) if supplement_path else []):
+        if add.get('source') != 'user':
+            continue
+        key = norm(add['name'])
+        if key not in approved or key in excluded:
+            raise ValueError('User spelling is not an approved name: ' + add['name'])
+        row = index.get(key)
+        if row is None:
+            row = {'name': add['name'], 'languages': [], 'variants': []}
+            names.append(row)
+            index[key] = row
+        if any(v['kana'] == add['kana'] for v in row['variants']):
+            continue
+        row['variants'].insert(0, {k: v for k, v in add.items() if k not in ('name', 'languages', 'usage')})
+        added += 1
     for add in json.loads(additions_path.read_text(encoding='utf-8')):
         key = norm(add['name'])
         if key not in approved or key in excluded:
             raise ValueError('Wikidata spelling is not an approved name: ' + add['name'])
         row = index.get(key)
         if row is None:
-            raise ValueError('Approved name missing from dictionary: ' + add['name'])
+            # Approved Wikidata-only names get a fresh row; they carry no language tag.
+            row = {'name': add['name'], 'languages': [], 'variants': []}
+            names.append(row)
+            index[key] = row
         if any(v['kana'] == add['kana'] for v in row['variants']):
             continue
         row['variants'].append({k: v for k, v in add.items() if k != 'spellings'})
         added += 1
+    names.sort(key=lambda r: norm(r['name']))
     names_path.write_text(json.dumps(names, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
+    meta_path = names_path.parent / 'meta.json'
+    if meta_path.exists():
+        meta = json.loads(meta_path.read_text(encoding='utf-8'))
+        meta['records'] = len(names)
+        meta_path.write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding='utf-8')
     return added
 
 
 def write_supplement(audit):
     """Only approved names contribute spellings. Accent-only spellings add their kana, not an alias:
     the app's accent-insensitive search already matches them, and an identical alias would show an empty 'Also spelled' line."""
+    policy = json.loads((base / 'name-policy.json').read_text(encoding='utf-8'))
+    rejected = {(norm(r['name']), r['kana']) for r in policy.get('rejectedWikidataReadings', [])}
     additions = {}
     for row in audit:
         if row['status'] not in ('approved-existing', 'spelling-variant'):
             continue
         canonical = row.get('canonicalName', row['name'])
         key = (norm(canonical), row['kana'])
+        if key in rejected:
+            continue
         qid = row['item'].rsplit('/', 1)[1]
         add = additions.setdefault(key, {
             'name': canonical,

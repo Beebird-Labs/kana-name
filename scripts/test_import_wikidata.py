@@ -140,4 +140,9 @@ for row in shipped:
         assert key in approved and key not in excluded, row['name']
         assert row['variants'][0]['source'] == 'tuttle' or not any(v['source'] == 'tuttle' for v in row['variants'])
 
-print('Passed Wikidata import validation, provenance, exclusion, collision, and merge checks.')
+# Rejected Wikidata readings never reach the shipped data; user spellings lead.
+abe = next(row for row in shipped if row['name'] == 'Abe')
+assert abe['variants'][0]['kana'] == 'アーブ' and abe['variants'][0]['source'] == 'user'
+assert not any(v['kana'] == 'アベ' for v in abe['variants'])
+
+print('Passed Wikidata import validation, provenance, exclusion, collision, merge, and rejected-reading checks.')
