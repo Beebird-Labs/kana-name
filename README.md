@@ -14,6 +14,8 @@ Double-click **Kana Name.html** in this folder. It opens in your regular browser
 
 Known names shows seven random names under **A SAMPLING OF NAMES** on opening and whenever the search is cleared. Samples respect the selected language filter. Both name fields capitalize name parts as you type, preserving internal capitals.
 
+Full names with several parts, such as **Mary Jane Smith** or **Jean-Pierre Dupont**, are supported. Known names combines each part's documented spelling into one result when every part is in the library, joined with a middle dot (・). Each part can be switched between its published spellings. Best guess uses library spellings for the parts it recognizes and simple spelling rules for the rest.
+
 ## Choose a font
 
 Use **Font** on the name card to choose System default, Dela Gothic One, Rampart One, Mochiy Pop P One, or Noto Sans JP (900). The choice applies to your katakana preview and printed labels in all three modes. Copy still copies plain katakana text.

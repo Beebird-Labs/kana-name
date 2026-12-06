@@ -1,5 +1,5 @@
 SELECT DISTINCT ?item ?englishName ?katakana ?nameType ?originLang ?originLangLabel WHERE {
- VALUES (?class ?nameType) { (wd:Q202444 "given") (wd:Q12308941 "given") (wd:Q11879590 "given") (wd:Q101352 "surname") }
+ VALUES (?class ?nameType) { (wd:Q202444 "given") (wd:Q12308941 "given") (wd:Q11879590 "given") (wd:Q3409032 "given") (wd:Q1130279 "given") (wd:Q101352 "surname") }
  ?item wdt:P31 ?class ; wdt:P407 ?originLang ; rdfs:label ?englishName ; rdfs:label ?katakana .
  FILTER(?originLang NOT IN (wd:Q5287, wd:Q20923490))
  FILTER(LANG(?englishName) = "en")
