@@ -1,8 +1,10 @@
 import {charts,specials,filterKana,normalize,fromRomaji,breakdown,toRomaji,guessName,nameParts} from './kana.js?v=eba0b2aecfe2';
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
-let names=[],meta={},mode='known',language='all',chart='basic',limit=7,selected=null,selectedName='',variantIndex=0,builder='',history=[],toastTimer;
+let names=[],meta={},mode='known',filter='all',chart='basic',limit=7,selected=null,selectedName='',variantIndex=0,builder='',history=[],toastTimer;
 const labels={en:'English',es:'Spanish',pt_BR:'Brazilian Portuguese'};
-let sampledNames=[],sampleLanguage=null;
+let sampledNames=[],sampleFilter=null;
+// Filter values: 'all', 'lang:<code>' for the language subsets, or 'origin:<name>' for any recorded origin.
+const matchesFilter=n=>filter==='all'||(filter.startsWith('lang:')?n.languages.includes(filter.slice(5)):(n.origins||[]).includes(filter.slice(7)));
 let output={name:'Emma',kana:'エマ',kind:'known'},guessOutput={name:'',kana:'',kind:'guess'};
 const mobileLayout=matchMedia('(max-width:900px)'),resultCard=$('.name-card');
 function placeResultCard(){const parent=mobileLayout.matches?$('.workspace'):$('.preview-area');if(resultCard.parentElement!==parent)parent.prepend(resultCard)}
@@ -44,7 +46,7 @@ function compositeSearch(raw){
  if(parts.length<2||findNamePart(raw))return {composite:null,missing:[]};
  const missing=[],pieces=parts.map(text=>{const row=findNamePart(text);if(!row)missing.push(text);return {text,row,index:0}});
  if(missing.length)return {composite:null,missing};
- if(language!=='all'&&pieces.some(p=>!p.row.languages.includes(language)))return {composite:null,missing:[]};
+ if(filter!=='all'&&pieces.some(p=>!matchesFilter(p.row)))return {composite:null,missing:[]};
  const key=pieces.map(p=>normalize(p.text)).join(' ');
  // Keep the user's chosen alternative for each part while the same name stays on screen.
  if(selected?.composite&&selected.key===key)return {composite:selected,missing:[]};
@@ -154,12 +156,19 @@ $('#print-confirm').onclick=async()=>{
 };
 window.addEventListener('beforeprint',updateLabel);
 new ResizeObserver(()=>{if($('#print-dialog').open)updateLabel()}).observe($('#label-preview-shell'));
-function renderResults(){if(!names.length)return;const raw=$('#name-search').value.trim(),q=normalize(raw);let pool=names.filter(n=>(language==='all'||n.languages.includes(language))&&(!q||normalize(n.name).includes(q)||(n.aliases||[]).some(alias=>normalize(alias).includes(q))||n.variants.some(v=>v.kana.includes(q))));
+// List every origin recorded in the library, A–Z, with how many names carry it.
+function buildOriginOptions(){
+ const counts=new Map();
+ names.forEach(n=>(n.origins||[]).forEach(origin=>counts.set(origin,(counts.get(origin)||0)+1)));
+ const options=[...counts].sort((a,b)=>a[0].localeCompare(b[0])).map(([origin,count])=>{const option=el('option','',`${origin} (${count.toLocaleString()})`);option.value='origin:'+origin;return option});
+ $('#origin-options').replaceChildren(...options);
+}
+function renderResults(){if(!names.length)return;const raw=$('#name-search').value.trim(),q=normalize(raw);let pool=names.filter(n=>matchesFilter(n)&&(!q||normalize(n.name).includes(q)||(n.aliases||[]).some(alias=>normalize(alias).includes(q))||n.variants.some(v=>v.kana.includes(q))));
  if(q)pool.sort((a,b)=>(normalize(a.name)===q?-2:normalize(a.name).startsWith(q)?-1:0)-(normalize(b.name)===q?-2:normalize(b.name).startsWith(q)?-1:0)||a.name.localeCompare(b.name));
  else{
   // Keep the sample stable while choosing spellings or showing more results.
-  if(sampleLanguage!==language||!sampledNames.length){
-   sampledNames=[...pool];sampleLanguage=language;
+  if(sampleFilter!==filter||!sampledNames.length){
+   sampledNames=[...pool];sampleFilter=filter;
    for(let i=sampledNames.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[sampledNames[i],sampledNames[j]]=[sampledNames[j],sampledNames[i]]}
   }
   pool=sampledNames;
@@ -219,7 +228,7 @@ for(const id of ['name-search','guess-name']){
  input.addEventListener('input',event=>{if(!event.isComposing)update()});
  input.addEventListener('compositionend',update);
 }
-$$('.mode').forEach(b=>b.onclick=()=>switchMode(b.dataset.mode));$$('.filter').forEach(b=>b.onclick=()=>{language=b.dataset.language;limit=7;$$('.filter').forEach(x=>{x.classList.toggle('active',x===b);x.setAttribute('aria-pressed',String(x===b))});renderResults()});
+$$('.mode').forEach(b=>b.onclick=()=>switchMode(b.dataset.mode));$('#name-filter').onchange=e=>{filter=e.target.value;limit=7;renderResults()};
 $('#load-more').onclick=()=>{limit+=40;renderResults()};$('#try-guess').onclick=()=>{if($('#name-search').value)$('#guess-name').value=$('#name-search').value;switchMode('guess');$('#guess-name').focus()};$('#try-build').onclick=()=>switchMode('build');const generateAndReveal=()=>{const before=output;generate();if(output!==before&&matchMedia('(max-width:900px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};$('#generate').onclick=generateAndReveal;$('#clear-guess').onclick=()=>{$('#guess-name').value='';setOutput({name:'',kana:'',kind:'guess'});$('#guess-name').focus()};$('#guess-name').onkeydown=e=>{if(e.key==='Enter'&&!e.isComposing)generateAndReveal()};
 $('#edit-builder').onclick=()=>{builder=output.kana;history=[];switchMode('build');if(matchMedia('(max-width:900px)').matches)resultCard.scrollIntoView({behavior:'smooth',block:'start'})};
 $$('.chart-tab').forEach(b=>b.onclick=()=>{chart=b.dataset.chart;$('#romaji-input').value='';renderChart()});
@@ -229,4 +238,4 @@ $('#add-romaji').onclick=()=>{const value=$('#romaji-input').value;if(!value.tri
 $('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(output.kana);toast('Katakana copied.')}catch{const t=el('textarea');t.value=output.kana;t.style.position='fixed';t.style.opacity='0';document.body.append(t);t.select();const ok=document.execCommand('copy');t.remove();toast(ok?'Katakana copied.':'Copy unavailable. Select the katakana text to copy it.')}};
 function showAbout(){$('#about-dialog').showModal()}$('#about-button').onclick=showAbout;$('#sources-footer').onclick=showAbout;$('#close-about').onclick=()=>$('#about-dialog').close();$('#about-dialog').onclick=e=>{if(e.target===$('#about-dialog')){const r=e.target.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)e.target.close()}};
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)&&!$('#about-dialog').open){e.preventDefault();switchMode('known');$('#name-search').focus()}});
-try{const responses=await Promise.all([fetch('names.json?v=8ac98de6b378'),fetch('meta.json?v=a4fe4b7af646')]);if(responses.some(r=>!r.ok))throw Error('Fetch failed');[names,meta]=await Promise.all(responses.map(r=>r.json()));$('#library-count').textContent=`${names.length.toLocaleString()} documented names`;$('#about-count').textContent=`${names.length.toLocaleString()} name records, including ${meta.languageCounts.en.toLocaleString()} in the English subset, ${meta.languageCounts.es.toLocaleString()} Spanish, and ${meta.languageCounts.pt_BR.toLocaleString()} Brazilian Portuguese. Subsets overlap. Dictionary snapshot: ${meta.dictionaryDate.replace(/\s*-->.*/,'')}.`;selected=names.find(n=>n.name==='Emma')||names[0];if(mode==='known')choose(selected);else renderResults();}catch(error){$('#library-count').textContent='Library unavailable';$('#results').append(el('div','empty-state','The name library could not load. Refresh to retry. Best guess and the syllabary builder are still available.'));if(mode==='known')setOutput({name:'Your name',kana:'',kind:'known'})}
+try{const responses=await Promise.all([fetch('names.json?v=9441feca8e7b'),fetch('meta.json?v=79106f118316')]);if(responses.some(r=>!r.ok))throw Error('Fetch failed');[names,meta]=await Promise.all(responses.map(r=>r.json()));buildOriginOptions();$('#library-count').textContent=`${names.length.toLocaleString()} documented names`;$('#about-count').textContent=`${names.length.toLocaleString()} name records, including ${meta.languageCounts.en.toLocaleString()} in the English subset, ${meta.languageCounts.es.toLocaleString()} Spanish, and ${meta.languageCounts.pt_BR.toLocaleString()} Brazilian Portuguese. Subsets overlap. Dictionary snapshot: ${meta.dictionaryDate.replace(/\s*-->.*/,'')}.`;selected=names.find(n=>n.name==='Emma')||names[0];if(mode==='known')choose(selected);else renderResults();}catch(error){$('#library-count').textContent='Library unavailable';$('#results').append(el('div','empty-state','The name library could not load. Refresh to retry. Best guess and the syllabary builder are still available.'));if(mode==='known')setOutput({name:'Your name',kana:'',kind:'known'})}

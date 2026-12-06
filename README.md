@@ -10,7 +10,7 @@ A static, browser-local app for finding documented name spellings, making rough 
 
 ## Open the app
 
-Double-click **Kana Name.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
+Double-click **index.html** in this folder. It opens in your regular browser and works offline. No server, installation, ChatGPT account, or API key is needed. All three modes and the name library are included, along with the Jarred and Jarod aliases for Jared.
 
 Known names shows seven random names under **A SAMPLING OF NAMES** on opening and whenever the search is cleared. Samples respect the selected language filter. Both name fields capitalize name parts as you type, preserving internal capitals.
 
@@ -30,7 +30,7 @@ Select **Print label** in the preview, choose your installed thermal printer, an
 
 ## Edit the app
 
-Edit `dist/index.html`, `dist/styles.css`, `dist/app.js`, or `dist/kana.js`. With Node.js installed, run `npm run build` to regenerate **Kana Name.html** and the GitHub Pages `docs/` folder, and `npm test` to run the existing checks. There are no npm dependencies to install.
+Edit `dist/index.html`, `dist/styles.css`, `dist/app.js`, or `dist/kana.js`. With Node.js installed, run `npm run build` to regenerate **index.html** and the GitHub Pages `docs/` folder, and `npm test` to run the existing checks. There are no npm dependencies to install.
 
 For development using the separate source files, run `npm run dev` and open http://127.0.0.1:4173. Python 3 is needed for that optional development server.
 
